@@ -3029,6 +3029,8 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [M_stopwatch](https://github.com/urbanjost/M_stopwatch): package for measuring cpu and wall clock execution time by urbanjost, based on [StopWatch](https://math.nist.gov/StopWatch/). It supports the wall clock, CPU clock, and a breakdown of the CPU clock into user and system times.
 
+[Nathan Ouedraogo](https://github.com/noshou/NdTreeFortran): thread-safe N-dimensional tree library, by Nathan Ouedraogo. It provides two concrete tree types, a balanced kd-tree and a balanced ball-tree, both with radius nearest-neighbour search, id-based lookup, physical node removal, and DBSCAN clustering.
+
 [oolong](https://github.com/EdHone/oolong): object-oriented logging system by Ed Hone that aims to provide a simple, flexible logging interface that will enable a wide range of logging functionality for a wide range of model paradigms
 
 [orbs](https://github.com/degawa/orbs): wrapper that allows arithmetic operations for [stdlib_bitsets](https://stdlib.fortran-lang.org/page/specs/stdlib_bitsets.html), by Tomohiro Degawa. It expands the range of information conveyed by bitsets by providing several operators, including logical, shift, and arithmetic operators on the bitset.
