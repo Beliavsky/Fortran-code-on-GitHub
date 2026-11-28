@@ -2520,6 +2520,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [fortdb](https://github.com/jpf-x/fortdb): Fortran Database (binary) file definition that allows easy reading and writing of datasets, with Fortran and Python interfaces, by jpf-x
 
+[fortio](https://github.com/lazy-fortran/fortio): library for a defined subset of NetCDF and HDF5, by Christopher Albert. It reads and writes these formats without linking NetCDF, HDF5, zlib, or another compression library.
+
 [FORtran-based Binary-io Interface Toolkit (forbit)](https://github.com/koseiohara/forbit): Python class calling Fortran to read no-header binary files, by Kosei Ohara
 
 [FortranDirectAccess](https://github.com/koseiohara/FortranDirectAccess): module to read or write binary files, with NaN is detected before output and after input, by Kosei Ohara. Functions are available for scalar, 1D, 2D, and 3D variables that are single or double precision.
