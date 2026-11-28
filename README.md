@@ -4610,6 +4610,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [fortran-weno](https://github.com/dongli/fortran-weno): implements (WENO) weighted essentially non-oscillatory algorithms, by Li Dong and Zhou Lilong
 
+[Generated Interpolations and Derivatives, Exact to Order N (GIDEON)](https://github.com/szaghi/GIDEON): finite-difference and finite-volume stencil operators for HPC: derivatives of order 1 to 6, values and derivatives at faces, conversions between cell averages and point values, centred and upwind, and the 3-D gradient, divergence, curl and Laplacian; flux-form dissipation, filters and compact (Padé) operators with their line solvers, by Stefano Zaghi
+
 [heatcompact3d](https://github.com/tlestang/heatcompact3d): 3D heat equation solver based on 6th order compact finite differences schemes, by Thibault Lestang
 
 [laplace-2D](https://github.com/TarasKuzyo/laplace-2D): solve Laplace (or Poisson) equation in 2D on a rectangular grid using OpenMP, by Taras Kuzyo
