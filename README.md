@@ -4212,6 +4212,8 @@ and Bogacki-Shampine Runge-Kutta 3rd/2nd Order (variable step).
 
 [fortran-xtfc](https://github.com/neuralXray/fortran-xtfc): Extreme Theory of Functional Connections (X-TFC) algorithm to solve ordinary differential equations (ODEs) as initial value problems, applied to Robertson's problem in chemical kinetics, by neuralXray
 
+[fvode](https://github.com/jacobwilliams/fvode): translation of the CVODE ODE integrator from SUNDIALS v7.9.0, by Jacob Williams. CVODE is a solver for stiff and nonstiff ordinary differential equation (ODE) systems (initial value problem) given in explicit form.
+
 [generic_rk](https://github.com/cbcoutinho/generic_rk): modularize solvers for ordinary differential equations (ODEs) in Fortran, by cbcoutinho
 
 [Hairer-Wanner solvers for stiff ODE problems (hwode)](https://github.com/cpmech/hwode): code from the books Hairer, Norsett and Wanner (1993): [Solving Ordinary Differential Equations. Nonstiff Problems. 2nd edition](https://link.springer.com/book/10.1007/978-3-540-78862-1). Springer Series in Comput. Math. and Hairer and Wanner (1996): [Solving Ordinary Differential Equations. Stiff and Differential-Algebraic Problems. 2nd edition](https://link.springer.com/book/10.1007/978-3-642-05221-7). Springer Series in Comput. Math.
