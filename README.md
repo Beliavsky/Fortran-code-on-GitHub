@@ -4238,6 +4238,8 @@ and Bogacki-Shampine Runge-Kutta 3rd/2nd Order (variable step).
 
 [rklib](https://github.com/jacobwilliams/rklib): Fixed and variable-step Runge-Kutta solvers in Modern Fortran, by Jacob Williams
 
+[Stage-wise Evolution Library for Accelerators and HPC (SELAH)](https://github.com/szaghi/SELAH): time-evolution operators for block-structured field solvers, by Stefano Zaghi and Giacomo Rossi. Successor of [FOODIE](https://github.com/szaghi/FOODIE): verified scheme tableaux, bandwidth-bound kernels over the caller's arrays, and a stepper the caller drives one stage at a time, with no dynamic dispatch where the cells are swept.
+
 [stiff3](https://github.com/ivan-pi/stiff3): subprogram for solving stiff autonomous systems of ordinary differential equations (ODE's) using a semi-implicit Runge-Kutta method with three steps (SIRK3), by Ivan Pribec and Sebastian Ehlert. The stiff3 source code was originally published in the following book: Villadsen, J., & Michelsen, M. L. (1978). [Solution of differential equation models by polynomial approximation](http://www.gbv.de/dms/ilmenau/toc/011270667.PDF). Prentice-Hall, Inc.
 
 [sundials_cuda_fortran](https://github.com/VictoriaGuenter/sundials_cuda_fortran): interfaces for the NVector and Magma Dense SUNMatrix for [Sundials](https://github.com/LLNL/sundials), by Victoria Guenter. An associated talk is [GPU Acceleration of the SUMMA-SUNDIALS Land Model](https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1659173).
