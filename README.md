@@ -3313,6 +3313,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [Fortran_Julia_HPC](https://github.com/mbzadegan/Fortran_Julia_HPC): demo of high performance computing by linking Fortran and Julia with multithreading, by Mohamad Badiezadegan
 
+[gld-arrow-fortran](https://github.com/leo-gan/gld-arrow-fortran): Fortran numeric arrays over the Arrow C Data Interface, by Leonid Ganeline. The library fills and reads ArrowSchema and ArrowArray for contiguous little-endian numeric buffers. It does not link libarrow, and it does not read or write Arrow IPC files or streams.
+
 [hwinfo-fortran](https://github.com/ShinobuAmasaki/hwinfo-fortran): provides access to hardware information using OS APIs for Unix-like operating systems, by Shinobu Amasaki
 
 [interfacing_fortran_from_python](https://github.com/ofmla/interfacing_fortran_from_python): training course -- interfacing Fortran and Python: using cffi, ctypes and Cython, by Oscar Mojica. It focuses on the explicit C interface route, that is, coding explicit C interface in Fortran and calling that with Python libraries.
