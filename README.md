@@ -3156,6 +3156,9 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [fplt](https://github.com/sebastian-mutz/fplt): scientific plotting library for producing high-quality ("publication-ready") figures quickly by leveraging the GMT(Generic Mapping Tools) C-API and Fortran's derived types, by Sebastian G. Mutz. FPLT includes procedures for producing geographical maps, xy-plots, heat maps, animated figures, and more.
 
+[fterm](https://github.com/jacobwilliams/fterm): terminal emulator library for Fortran programs, by Jacob Williams. It has
+a pseudo-terminal to run a shell or another interactive program, an xterm-compatible emulator that turns the program's output into a screen of character cells, and a Qt widget that shows the screen and sends the user's keys back, built on [qt-fortran](https://github.com/jacobwilliams/qt-fortran).
+
 [ftk](https://github.com/arjenmarkus/ftk): provides a straightforward means to build graphical user-interfaces in Fortran based on Tcl/Tk, by Arjen Markus. In its current state it is proof of concept, not a full-fledged library.
 
 [FVisualizer](https://github.com/Lor1290/FVisualizer): tool made with GTK to visualize math equations, by PoliCoding
