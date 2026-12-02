@@ -71,6 +71,8 @@
 
 [MZ2SYNTH](https://github.com/frankenbeans/MZ2SYNTH): wavetable synthesizer by E. Lamprecht inspired by the ANS synthesizer built by Yevgeny Murzin
 
+[Ruhe](https://github.com/mjwhite4/Ruhe): chess engine by mjwhite4. It connects legal move generation, a minimal alpha-beta negamax search, iterative deepening, static evaluation, and UCI interaction.
+
 [TapTempo Fortran](https://github.com/vmagnin/TapTempo-Fortran): command line taptempo written in modern Fortran, by Vincent Magnin. Listen to a song and hit enter key with style and you'll get the corresponding number of beats per minute (BPM). 
 
 [Tonbandfetzen](https://github.com/janberges/Tonbandfetzen): collection of command-line tools to compose music based on audio fragments generated from plain text input, by Jan Berges
