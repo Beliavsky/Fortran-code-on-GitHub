@@ -3876,6 +3876,8 @@ useful results regarding the thermodynamics and the structural properties of the
 
 [814-fm-2001](https://github.com/ToMs-Algo/814-fm-2001): [Algorithm 814: Fortran 90 software for floating-point multiple precision arithmetic, gamma and related functions](https://dl.acm.org/doi/10.1145/504210.504211), by David M. Smith, whose [site](https://dmsmith.lmu.build/) has the latest version. Also [911-fm-2010](https://github.com/ToMs-Algo/911-fm-2010), Algorithm 911: Multiple-Precision Exponential Integral and Related Functions, and [786-fm-1997](https://github.com/ToMs-Algo/786-fm-1997), Algorithm 786: multiple-precision complex arithmetic and functions.
 
+[FmaX](https://github.com/htymjun/FmaX): fypp-powered GPU device function generator to maximize performance with hardware-native FMA (fused multiply-add) optimization, by Jun Hatayama
+
 [FMPFR](https://github.com/tkoenig1/FMPFR): Fortran binding to the [GNU MPFR Library multi-precision library](https://www.mpfr.org/), by Thomas Koenig
 
 [Fortran Multiple Precision Library (FMPL)](https://github.com/supercomputerprimesearch/fmpl): by Zander Lewis
