@@ -4759,6 +4759,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Arbitrary Linear Plasma Solver (ALPS)](https://github.com/danielver02/ALPS): parallelised numerical code that solves the Vlasov-Maxwell dispersion relation in hot (even relativistic) magnetised plasma, associated with paper [ALPS: the Arbitrary Linear Plasma Solver](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/alps-the-arbitrary-linear-plasma-solver/B05A3FFAA8875A37A1BDB128DEB58EA1) by Verscharen, D., Klein, K. G., Chandran, B. D. G., Stevens, M. L., Salem, C. S., and Bale, S. D.: , J. Plasma Phys. (2018)
 
+[bia_3d_gpu](https://github.com/shun-ichi-oikawa/bia_3d_gpu): accelerates three-dimensional N-body simulations by decomposing pairwise interactions into analytical two-body Keplerian/Coulomb orbits (ALG: ellipse, parabola, hyperbola) or adaptive 6-stage, 5th-order Runge–Kutta–Fehlberg (RKF) integrations [Fehlberg, 1969] on NVIDIA GPUs in strict FP64 precision, by shun-ichi-oikawa
+
 [EDIPIC-2D](https://github.com/PrincetonUniversity/EDIPIC-2D): 2D version of [EDIPIC](https://github.com/PrincetonUniversity/EDIPIC), a particle-in-cell code developed for low temperature plasma applications, by Dmytro Sydorenko et al..
 
 [EPOCH](https://github.com/Warwick-Plasma/epoch): particle-in-cell code for plasma physics simulations. An associated paper is [Contemporary particle-in-cell approach to laser-plasma modelling](https://iopscience.iop.org/article/10.1088/0741-3335/57/11/113001), by T. D. Arber et al., <i>Plasma Physics and Controlled Fusion</i> (2015). Also [Cylindrical EPOCH](https://github.com/Warwick-Plasma/cylindrical_epoch), a version of EPOCH re-written using cylindrical co-ordinates, for quasi-3D laser-plasma simulations.
