@@ -4261,6 +4261,8 @@ and Bogacki-Shampine Runge-Kutta 3rd/2nd Order (variable step).
 
 [sundials_cuda_fortran](https://github.com/VictoriaGuenter/sundials_cuda_fortran): interfaces for the NVector and Magma Dense SUNMatrix for [Sundials](https://github.com/LLNL/sundials), by Victoria Guenter. An associated talk is [GPU Acceleration of the SUMMA-SUNDIALS Land Model](https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1659173).
 
+[SymplecF](https://github.com/tmfss/SymplecF): library of symplectic integrators for separable and non-separable Hamiltonian flows, by Timóteo Fassoni. Implements structure-preserving integration schemes whose discrete flow maps satisfy the symplectic condition $$ M^T J M = J $$ obeying Liouville's theorem and bounding energy errors to small, non-drifting oscillations around a modified (shadow) Hamiltonian.
+
 [twopnt](https://github.com/perazz/twopnt): modern Fortran translation by Federico Perini of the [TWOPNT](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=dcf780dafc70adedeff9a9348d5e5e2225031326) program for boundary value problems
 
 ## Optimization
