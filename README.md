@@ -2622,6 +2622,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [parallelIO](https://github.com/larsbuntemeyer/parallelIO): environment to write NetCDF files in parallel and serial mode using NetCDF4 and MPI, by Lars Buntemeyer. The code is used testing different MPI strategies and parallel IP for the regional climate model [REMO](https://www.remo-rcm.de/).
 
+[parquet-fortran](https://github.com/etempel/parquet-fortran): read and write parquet files, with the table's schema and metadata defined in the MAML format and converted to VOTable-style metadata in the parquet header, by Elmo Tempel. Around that sit the utilities a program reading columnar data usually needs — statistics, numerics, astronomy, random numbers and spatial search, program infrastructure — each importable on its own, and most of them free of any Arrow dependency.
+
 [plot3dtool](https://github.com/Adermr/plot3dtool): library providing uniform interfaces helping process files in PLOT3D format, by Zhenling Jia. PLOT3D is a standard file format in computational fluid dynamics used for storing grid and results data.
 
 [qfyaml](https://github.com/yantosca/qfyaml): quick Fortran YAML parser, by Bob Yantosca
