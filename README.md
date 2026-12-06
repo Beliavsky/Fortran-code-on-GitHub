@@ -4536,6 +4536,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [havaita](https://github.com/jeffhammond/havaita): MPI Fortran type inference -- shows how to write a modern Fortran interface to MPI which infers arguments that are already contained in the Fortran type itself, such as element type and count, and renders optional arguments when context is sufficient, by Jeff Hammond
 
+[HPC Environment, Ranks, Accounting, Logging, Devices (HERALD)](https://github.com/szaghi/HERALD): ranks and node topology, named timers reduced over the ranks, the memory budget of a rank, messages with the rank prefix, a fatal path that stops every rank, and the binding of ranks to devices, by Stefano Zaghi
+
 [HPCLessons](https://github.com/gamati01/HPCLessons): notes and simple programs from a course "HPC lessons for PhD students", by Giorgio Amati and Alessandro Ceci
 
 [Hybrid CPU programming with OpenMP and MPI](https://github.com/csc-training/hybrid-openmp-mpi): exercise material and model answers for the [CSC course](https://events.prace-ri.eu/event/1225/), by Jussi Enkovaara and Martti Louhivuori
