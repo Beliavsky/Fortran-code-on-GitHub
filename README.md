@@ -1187,6 +1187,8 @@ derived types that mimic tensor fields and differential and integral operators f
 
 [maps](https://github.com/degawa/maps): wrapper by Tomohiro Degawa for [stdlib_hashmaps](https://stdlib.fortran-lang.org/page/specs/stdlib_hashmaps.html) that simplifies adding a key-value mapping and getting the value mapped to a key
 
+[M_flatten](https://github.com/urbanjost/M_flatten): provides a procedure which returns a rank one array pointer which points to a scalar or an array of any shape, by urbanjost. This allows a procedure with an explicit interface to have an argument that is a scalar or multi-dimensioned array as well as a vector passed without having to define a generic interface.
+
 [M_hashkeys](https://github.com/urbanjost/M_hashkeys): collection of hash key generator modules, by urbanjost
 
 [mheap](https://github.com/trifling/mheap): implementation of the heap data structure, by Daniel Peña
