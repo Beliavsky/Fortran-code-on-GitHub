@@ -857,6 +857,8 @@ simulating and forecasting meteorological phenomena.
 
 [fpm-gdb](https://github.com/urbanjost/fpm-gdb): plugin for FPM that runs gdb in vim on Linux, by urbanjost
 
+[fpm-makefile](https://github.com/urbanjost/fpm-makefile): fpm plugin that resolves a project's dependency graph and generates a standalone, portable GNU Makefile, by urbanjost
+
 [fpm-search](https://github.com/urbanjost/fpm-search): finds information about registered fpm (Fortran Package Manager) packages, by urbanjost
 
 [fpm-watch](https://github.com/gha3mi/fpm-watch): plugin for the Fortran Package Manager that automatically rebuilds, tests or runs a project whenever relevant source files change, by Seyed Ali Ghasemi. It supports dependency awareness, low CPU idle mode and automatic restart capability.
