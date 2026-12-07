@@ -3915,6 +3915,8 @@ useful results regarding the thermodynamics and the structural properties of the
 
 [forncnn](https://github.com/mizu-bai/forncnn): experimental Fortran binding for [ncnn](https://github.com/Tencent/ncnn) c_api, by mizu-bai. Ncnn is a high-performance neural network inference framework optimized for the mobile platform.
 
+[fortgp](https://github.com/lazy-fortran/fortgp): implementation of exact, zero-mean scalar Gaussian-process regression, by Christopher Albert. The squared-exponential covariance has amplitude measured as a standard deviation and one positive length per input dimension, in that input's units.
+
 [FortInfer](https://github.com/thirawat27/FortInfer): modern LLM inference engine written from scratch, by Thirawat Sinlapasomsak. It runs the same GGUF files as llama.cpp and decodes on an NVIDIA GPU at 76–96 % of llama.cpp's speed (91 % on average).
 
 [FortLearner](https://github.com/NaoMatch/FortLearner): linear regression, logistic regression, stochastic gradient descent, decision trees, ensemble trees, boosting trees, and dimension reduction, by NaoMatch
@@ -3931,9 +3933,9 @@ useful results regarding the thermodynamics and the structural properties of the
 
 [Fortran-ML-Interface](https://github.com/RWTH-HPC/Fortran-ML-Interface): interface to the [AIxeleratorService](https://github.com/RWTH-HPC/AIxeleratorService), a library to couple HPC applications with machine/deep learning inference accelerated on GPUs or other devices, from RWTH-HPC
 
-[fortran-NeuralNetwork](https://github.com/Jonas-Finkler/fortran-NeuralNetwork): Simple implementation of a neural network, implemented in Fortran, by Jonas-Finkler
+[fortran-NeuralNetwork](https://github.com/Jonas-Finkler/fortran-NeuralNetwork): Simple implementation of a neural network, implemented in Fortran, by Jonas-Finkler 
 
-[fortgp](https://github.com/lazy-fortran/fortgp): implementation of exact, zero-mean scalar Gaussian-process regression, by Christopher Albert. The squared-exponential covariance has amplitude measured as a standard deviation and one positive length per input dimension, in that input's units. 
+[fortransformer](https://github.com/pueo-labs/fortransformer): transformer inference engine, by Nick Seal. Verified against llama.cpp, run on every CPU and GPU its compilers can target, and kept small enough to read end to end.
 
 [fortran-tf-lib](https://github.com/Cambridge-ICCS/fortran-tf-lib): code and examples on directly calling Tensorflow / Pytorch / Keras ML models from Fortran, from Cambridge-ICCS
 
