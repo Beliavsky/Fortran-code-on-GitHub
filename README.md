@@ -3196,6 +3196,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [M_attr](https://github.com/urbanjost/M_attr): set terminal text attributes using ANSI escape sequences
 
+[M_boxes](https://github.com/urbanjost/M_boxes): zero-dependency, object-oriented Text User Interface (TUI) widget framework with cross-platform POSIX and Windows 10/11 Virtual Terminal support, by urbanjost. It has polymorphic widgets, declarative ASCII/UTF-8 Form blueprints, full UTF-8 support, viewport and input scrolling, flicker-free diff rendering and ANSI capture, and mouse and resize Support.
+
 [M_calcomp](https://github.com/urbanjost/M_calcomp): old graphics library used in conjunction with M_draw for work with old codes, by urbanjost. The CALCOMP library is a simple set of FORTRAN callable graphic routines that allows users to quickly construct plots.
 
 [M_color](https://github.com/urbanjost/M_color): convert between RGB color values and other common color models, by urbanjost
