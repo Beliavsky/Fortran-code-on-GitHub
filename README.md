@@ -3536,6 +3536,8 @@ For many practically useful two-variable functions ("sign-regular kernels"), Ker
 
 [HSSPACK](https://github.com/shengguolsg/HSSPACK): fast algorithms for the symmetric tridiagonal eigenvalue problems, the bidiagonal SVD and the banded DC problems, which are based on the hierarchically semiseparable (HSS) matrix techniques. Associated paper: [An improved divide-and-conquer algorithm for the banded matrices with narrow bandwidths](https://www.sciencedirect.com/science/article/pii/S0898122116301249), by Xiangke Liao et al., Computers & Mathematics with Applications (2016)
 
+[Induced Dimension Reduction (IDRS-package)](https://github.com/mbvangijzen/IDRS-package): package for solving large and sparse nonsymmetric linear systems of equations, by Martin van Gijzen. An iteration parameter determines the amount of vector operations and storage required by the method.
+
 [insitu_array](https://github.com/PaulStryck/insitu_array): in-place array transpose for Fortran, by Paul Stryck. Module uses a 1D array for storage and mimics differently shaped views to the same underlying data via pointer reassignment. 
 
 [Interpolative Decomposition Library (libid)](https://github.com/fastalgorithms/libid): a related preprint is [ID: a software package for low-rank approximation of matrices via interpolative decompositions](https://tygert.com/id_doc.4.pdf), by P. Martinsson et al. (2014)
