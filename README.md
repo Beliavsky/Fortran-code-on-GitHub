@@ -3923,6 +3923,8 @@ useful results regarding the thermodynamics and the structural properties of the
 
 [FortLearner](https://github.com/NaoMatch/FortLearner): linear regression, logistic regression, stochastic gradient descent, decision trees, ensemble trees, boosting trees, and dimension reduction, by NaoMatch
 
+[fortml](https://github.com/lazy-fortran/fortml): machine-learning library providing dense regression (including weighted Bayesian-ridge posterior inference), binary classification, neural models, exact and approximate Gaussian processes, lazy linear operators, and optimizer-facing derivative products, by Christopher Albert
+
 [fortnet](https://github.com/vanderhe/fortnet): using atom-centered symmetry functions to characterize local atomic environments, Fortnet provides easy access to the Behler-Parrinello-Neural-Network architecture to predict atomic or global properties of a physical system, featuring powerful but optional MPI parallelism, by vanderhe
 
 [fortran2xgb](https://github.com/christophkeller/fortran2xgb): interface for calling XGBoost from Fortran, by Christoph Keller. The idea is to train an XGBoost model externally, e.g. in Python, then save that model to disk (in the XGBoost internal binary format, e.g. using Booster.save_model() in Python), and later call the model from Fortran to make a prediction.
