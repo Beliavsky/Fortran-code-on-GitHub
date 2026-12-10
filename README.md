@@ -3412,6 +3412,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [FortranConsoleSpline](https://github.com/ja72/FortranConsoleSpline): module for cubic spline interpolation, by John Alexiou
 
+[Fortran Library for Interpolating and Evaluating Splines (FLIES)](https://github.com/jkkr2/FLIES): spline library for operations on B-spline based shapes as e.g. wings or rotor blades, by jkkr2 and RiekeJ. It provides easy-to-use classes with high level interfaces.
+
 [fortran-rbf](https://github.com/dongli/fortran-rbf): implementation of radial basis functions (RBF), by dongli
 
 [gf_int_node](https://github.com/gfell/gf_int_node): subroutines to find the index of the right interpolating node for each data point in an ordered array, by Giulio Fella. It speeds up computation by exploiting the ordering of both the array of interpolating nodes and of the array of data points.
