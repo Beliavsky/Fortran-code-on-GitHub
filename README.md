@@ -2670,6 +2670,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [yaFyaml](https://github.com/Goddard-Fortran-Ecosystem/yaFyaml): Fortran-based YAML parser, from Goddard-Fortran-Ecosystem. The rationale for this one is simply to be compatible with the containers in gFTL
 
+[yajl-fort](https://github.com/nncarlson/yajl-fort): object-oriented interface to the YAJL C library, which is an event-driven parser for JSON data streams, by Neil Carlson
+
 ## Finite Elements
 [CalculiX](https://github.com/Dhondtguido/CalculiX): 3D structural finite element program by Guido Dhondt and Klaus Wittig
 
