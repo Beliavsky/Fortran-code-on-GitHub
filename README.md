@@ -2634,6 +2634,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [plot3dtool](https://github.com/Adermr/plot3dtool): library providing uniform interfaces helping process files in PLOT3D format, by Zhenling Jia. PLOT3D is a standard file format in computational fluid dynamics used for storing grid and results data.
 
+[protobuf-fortran](https://github.com/jacobwilliams/protobuf-fortran): implementation of Protocol Buffers: a runtime library for the binary wire format, and protoc-gen-fortran, a protoc plugin (written in Fortran) that generates Fortran modules from .proto files, by Jacob Williams. Protobuf is Google’s language-neutral, platform-neutral, extensible mechanism for serializing structured data – XML, but smaller, faster, and simpler.
+
 [qfyaml](https://github.com/yantosca/qfyaml): quick Fortran YAML parser, by Bob Yantosca
 
 [readbyte](https://github.com/obreschkow/readbyte): simple routine to read individual bytes and 4/8-byte reals and integers from any file, by Danail Obreschkow
