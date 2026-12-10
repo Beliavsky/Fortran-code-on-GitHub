@@ -1844,6 +1844,8 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [geotiff-fortran](https://github.com/ramespada/geotiff-fortran): GeoTIFF reader module by Ramiro A. Espada. GeoTIFF is based on the TIFF format and is used as an interchange format for georeferenced raster imagery.
 
+[GFDS2026](https://github.com/mxd45za/GFDS2026): CUDA Fortran branch of the [Fire Dynamics Simulator (FDS)](https://github.com/firemodels/fds) for NVIDIA GPUs, by Xiao Xinming. It calculates three-dimensional low-Mach-number flow, multi-species transport, combustion, thermal radiation, and wall heat transfer.
+
 [gflow1](https://github.com/USEPA/gflow1): analytic element groundwater solver by Henk M. Haitjema. It solves steady state groundwater flow in a single aquifer, with support for conjunctive groundwater/surface water solutions, and interface seawater intrusion solutions. 
 
 [GIMPM-SSA-Damage](https://github.com/alex-huth/GIMPM_SSA_Damage): Generalized Interpolation Material Point Method for the Shallow Shelf Approximation of ice flow with Damage, by Alex Huth.
