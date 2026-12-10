@@ -2566,6 +2566,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [fortxarray](https://github.com/egiovan/fortxarray): lightweight, modern, object-oriented wrapper for NetCDF designed for seamless interoperability with Python's Xarray, by Edmondo Giovannozzi (ENEA). It abstracts NetCDF's complex C-style API into a simple, crash-safe Fortran type.
 
+[fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
+
 [fvtkhdf](https://github.com/nncarlson/fvtkhdf): library providing a high-level, object-oriented interface for generating VTKHDF files, a relatively new HDF5-based VTK file format used by ParaView, by Neil Carlson. It is designed for high-performance computing (HPC) applications, offering robust MPI-parallel output via HDF5, while also supporting serial workflows.
 
 [Fyaml](https://github.com/noaa-oar-arl/Fyaml): simple YAML parser, by Barry Baker. It supports basic YAML features including nested structures, sequences, various data types (strings, integers, floats, booleans, nulls), comments, anchors, and aliases.
