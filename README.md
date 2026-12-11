@@ -2676,6 +2676,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [yajl-fort](https://github.com/nncarlson/yajl-fort): object-oriented interface to the YAJL C library, which is an event-driven parser for JSON data streams, by Neil Carlson
 
+[zip-fortran](https://github.com/jacobwilliams/zip-fortran): read, write and modify ZIP archives, by Jacob Williams. Implements DEFLATE compression and decompression, ZIP64 support, and CRC checking.
+
 ## Finite Elements
 [CalculiX](https://github.com/Dhondtguido/CalculiX): 3D structural finite element program by Guido Dhondt and Klaus Wittig
 
