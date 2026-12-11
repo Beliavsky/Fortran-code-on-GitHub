@@ -5052,6 +5052,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Orbital-Dynamics](https://github.com/tomkimpson/Orbital-Dynamics): code for spin-orbital dynamics of spinning object on a curved spacetime, by Tom Kimpson
 
+[pack3d](https://github.com/justin-c-burton/pack3d): makes mechanically stable packings of soft spheres in three dimensions, by Justin C. Burton. It places N spheres at random in a periodic cube at a chosen volume fraction, then takes them to the nearest minimum of the potential energy, using either FIRE (fast) or steepest descent (slow, but finds the inherent state of the random start).
+
 [Parabolic two-band model Analyzer for Nonlinear electron Dynamics in Attosecond phenomena (PANDA)](https://github.com/shunsuke-sato/two_band_model): calculates electron dynamics and light-matter interactions, by Shunsuke A. Sato. It is based on a parabolic two-band model for electron structure and dynamics.
 
 [Parallel Integral Discrete Ordinates Transport Solver (PIDOTS)](https://github.com/lanl/pidots): software application for studying an alternative iterative and parallel solution technique for linear, deterministic neutral-particle radiation transport, by Joe Zerr et al.
