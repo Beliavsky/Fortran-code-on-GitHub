@@ -4324,6 +4324,9 @@ and Bogacki-Shampine Runge-Kutta 3rd/2nd Order (variable step).
 
 [EMSOL](https://github.com/ERGO-Code/EMSOL): primal simplex linear programming solver
 
+[evortran](https://gitlab.com/thomas.biekoetter/evortran): library designed to implement genetic algorithms for optimization problems, by Thomas Biekötter. With evortran, users can quickly apply genetic algorithms to a wide
+range of problems, from parameter optimization to complex search tasks, parameter scans or parameter reconstruction from nosiy data, all within a high-performance environment.
+
 [fast_critical_line_algorithm](https://github.com/afniedermayer/fast_critical_line_algorithm): fast implementation of Markowitz's Critical Line Algorithm with bindings in Matlab and Python, by Andras Niedermayer
 
 [ForTimize](https://github.com/fedebenelli/ForTimize): aims to standarize the way to call optimization functions to ease the process of selecting algorithms to optimize problems, by Federico E. Benelli. The gradient descent and Nelder-Mead algorithms are implemented.
