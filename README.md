@@ -3671,6 +3671,8 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [PSMMA_Git](https://github.com/shengguolsg/PSMMA_Git): Parallel Structured Matrix Multiplication Algorithms for low-rank displacement matrices, including Toeplitz, Hankel, Cauchy and Vandermonde matrices, by Shengguo Li. 
 
+[qdldl-fortran](https://github.com/jacobwilliams/qdldl-fortran): port of QDLDL, the sparse $LDL^T$ solver for quasi-definite matrices used inside the OSQP solver, by Jacob Williams. It comes with fill-reducing orderings (AMD and reverse Cuthill–McKee) and an object-oriented interface. 
+
 [qrupdate-ng](https://github.com/mpimd-csc/qrupdate-ng): library for fast updating of QR, LU, and Cholesky decompositions, by Jaroslav Hajek, updated by M. Koehler and C. Himpe
 
 [scalapack](https://github.com/Reference-ScaLAPACK/scalapack): library of high-performance linear algebra routines for parallel distributed memory machines. ScaLAPACK solves dense and banded linear systems, least squares problems, eigenvalue problems, and singular value problems.
