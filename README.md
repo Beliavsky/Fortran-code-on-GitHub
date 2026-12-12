@@ -5929,6 +5929,8 @@ described in more detail in his book [Subset Selection in Regression](https://ww
 ## Time Series
 [ACFbyFFT](https://github.com/lingtikong/ACFbyFFT): evaluates the auto(cross)-correlation of data in one or more columns of a file, by using the fftw 3.1.2 libraries, by lingtikong
 
+[burg_method_fortran](https://github.com/vzbrodov/burg_method_fortran): library for Burg autoregressive modelling and Maximum Entropy Method (MEM) spectral estimation of complex-valued time series, by vzbrodov
+
 [Butterworth-Filter](https://github.com/YoushanLiu/Butterworth-Filter): arbitrary-order Butterworth IIR Filter Zero-phase forward and reverse digital IIR filtering, by Youshan Liu
 
 [BVARmml](https://github.com/dingshutong/BVARmml): variable selection in Bayesian VAR models via marginalization of marginal likelihood, by dingshutong
