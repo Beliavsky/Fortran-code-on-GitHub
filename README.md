@@ -3122,6 +3122,8 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [accis](https://github.com/ihutch/accis): plotting and graphics library by Ian Hutchinson. Related project: [PLOTTRACES](https://github.com/ihutch/PLOTTRACES)
 
+[ANSIColorCodes](https://github.com/bmuralid/ANSIColorCodes): comprehensive library for colored terminal output using ANSI escape codes, by bmuralid. This library provides easy-to-use functions for adding colors, styles, and formatting to applications.
+
 [button](https://github.com/nicocardiel/button): library to use graphical buttons with PGPLOT, by Nicolás Cardiel
 
 [cairo-fortran](https://github.com/vmagnin/cairo-fortran): libcairo bindings for Fortran from the gtk-fortran project available as a separate fpm package, by Carlos Une
