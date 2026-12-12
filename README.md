@@ -1563,7 +1563,11 @@ engine, by montagdude and Geoff Sokoll
 [sodium](https://github.com/freevryheid/sodium): Fortran bindings by Andre Smit for [libsodium](https://github.com/jedisct1/libsodium), a C library for encryption, decryption, signatures, password hashing, etc.
 
 ## Databases
+[duckdb](https://github.com/freevryheid/duckdb): bindings to DuckDB C API, by Andre Smit and Ludovico Nicotina. DuckDB provides column-based data storage in contrast to other databases (SQLIte, PostgreSQL, etc) that are row-based
+
 [fodbc](https://github.com/rbarrel/fodbc): interface to Open Database Connectivity ([ODBC](https://en.wikipedia.org/wiki/Open_Database_Connectivity)), by RainBarrel
+
+[fortran-duckdb](https://github.com/tkdhss111/fortran-duckdb): collection of wrapper functions by Hisashi Takeda for the [DuckDB Fortran API](https://github.com/freevryheid/duckdb) of Andre Smit and Ludovico Nicotina
 
 [fortran-lmdb](https://github.com/interkosmos/fortran-lmdb): collection of interface bindings by interkosmos by the OpenLDAP [Lightning Memory-Mapped Database](http://www.lmdb.tech/doc/) (LMDB), a B-tree-based database management library modeled loosely on the BerkeleyDB API
 
