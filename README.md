@@ -3032,6 +3032,8 @@ unit testing, by Vladimir Terzi
 
 [fwalk](https://github.com/freevryheid/fwalk): Fortran bindings by Andre Smit for [libcwalk](https://github.com/likle/cwalk), a lightweight C path manipulation library for Unix and Windows
 
+[fx](https://github.com/lazy-fortran/fx): general-purpose infrastructure library with modules for string and path manipulation, hashing, caching, directed acyclic graphs, JSON parsing and generation, command-line parsing, process execution, file monitoring, logging, unit testing, the Language Server Protocol (LSP), and Model Context Protocol (MCP), by Christopher Albert
+
 [general-purpose-fortran](https://github.com/urbanjost/general-purpose-fortran): non-numeric tasks such as command-line parsing, string functions, date-and-time manipulation and display, interfacing to the C POSIX system routines, by urbanjost
 
 [HEDTOOLS](https://github.com/sbudaev/HEDTOOLS): set of modelling utilities and tools (implemented as portable modules, not object-oriented) that have general applicability and are used for data conversion, input/output, random number generation and execution logging, by Sergey Budaev
