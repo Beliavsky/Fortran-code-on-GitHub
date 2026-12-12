@@ -1110,6 +1110,8 @@ and Dmitry Pavlov. It uses BFGS for local optimization and two different forms o
 
 [DataFrame](https://github.com/Beliavsky/DataFrame): `DataFrame` is a Fortran derived type with indices, columns, and values of type `integer`, `character`, and `real(kind=dp)`, and `Table` is similar but has indices of type `character`, by Beliavsky. With the `DataFrame` and `Table` and associated procedures, it is simple to read CSV files and compute and display associated statistics.
 
+[dict_interop](https://github.com/mgoonde/dict_interop): interoperable dictionary structure, by miha gunde
+
 [enhanced-allocatables](https://github.com/PierUgit/enhanced-allocatables): proposal to extend allocatable arrays to be dynamically reallocatable/resizable, with an implementation that calls C++, by PierUgit
 
 [farena](https://github.com/dacarnazzola/farena): simple Fortran Arena Allocator for Real Arrays, by dacarnazzola. It supports arrays from rank 1-15, and will take either 32-bit or 64-bit integer dimensions for 1D requests.
