@@ -4976,6 +4976,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [fmm3dbie](https://github.com/fastalgorithms/fmm3dbie): FMM-accelerated boundary integral equation solvers that currently support high-order triangulation of smooth surfaces, from fastalgorithms
 
+[Fortran Hierarchical Equations of Motion (FEOM)](https://github.com/ACHunt123/Feom): high-performance simulation package for open quantum system dynamics, implementing the Hierarchical Equations of Motion (HEOM), by ACHunt123. Built for speed and scalability, the core propagation engine is written in Fortran with highly optimized complex sparse matrix linear algebra, while providing a seamless Python frontend for automated environment setup, matrix generation, and execution.
+
 [fort-fput](https://github.com/NotQuiteAwake/fort-fput): explores the [Fermi–Pasta–Ulam–Tsingou(FPUT) problem](https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem) in chaos theory by simulating a 1D chain with non-linear dynamics with symplectic integrators, by Jimmy Chen
 
 [Fortran_Journey-Quantum-Mechanics](https://github.com/physarief78/FORTRAN_JOURNEY-Quantum-Mechanics): simulates quantum mechanics problems, such as the quantum harmonic oscillator (QHO), finite and infinite quantum well, and orbitals of the hydrogen atom, by Muhammad Arief Mulyana
