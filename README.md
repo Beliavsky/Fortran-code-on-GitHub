@@ -1078,6 +1078,8 @@ and Dmitry Pavlov. It uses BFGS for local optimization and two different forms o
 
 [taurus_vap](https://github.com/project-taurus/taurus_vap): solves the variation after particle-number projection equations for real general Bogoliubov quasi-particle states represented in a spherical harmonic oscillator basis, from project-taurus
 
+[teokem-archeology](https://github.com/mlund/teokem-archeology): Metropolis Monte Carlo simulation of multicomponent electrolyte solutions, by Bo Jönsson et al. Ions are modelled as charged, hard particles using the primitive model of electrolytes.
+
 [THERMOCHIMICA](https://github.com/ORNL-CEES/thermochimica): computational library for chemical thermodynamics. It determines a unique combination of phases and their compositions for a prescribed chemical composition, temperature and pressure, from ORNL-CEES.
 
 [Thermopack](https://github.com/jabirali/thermopack): thermodynamic model library for fluid properties and PVT (pressure-volume-temperature) calculations, from [SINTEF Energy Research](https://www.sintef.no/en/sintef-energy/)
