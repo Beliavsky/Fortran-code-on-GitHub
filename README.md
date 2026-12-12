@@ -4042,6 +4042,8 @@ useful results regarding the thermodynamics and the structural properties of the
 
 [ForSolver](https://github.com/gha3mi/forsolver): solves linear and nonlinear equations, by Seyed Ali Ghasemi. For nonlinear equations the available methods are newton, newton-modified, newton-quasi-fd, newton-quasi-fd-modified, newton-quasi-cs, and newton-quasi-cs-modified, where "fd" and "cs" stand for the finite difference and complex step methods.
 
+[hompack](https://github.com/HugoMVale/hompack): package for finding zeros or fixed points of nonlinear systems using globally convergent probability-one homotopy algorithms, by Hugo Vale. It is a modernization of [HOMPACK90](https://github.com/vtopt/hompack90), intended to make the library easier to use and maintain. 
+
 [HOMPACK90](https://github.com/vtopt/hompack90): solves nonlinear systems of equations by homotopy methods. There are subroutines for fixed point, zero finding, and general homotopy curve tracking problems, utilizing both dense and sparse Jacobian matrices, and implementing three different algorithms: ODE-based, normal flow, and augmented Jacobian. Associated paper: [Algorithm 777: HOMPACK90: a suite of Fortran 90 codes for globally convergent homotopy algorithms](https://dl.acm.org/doi/10.1145/279232.279235), by Layne T. Watson et al.
 
 [JFNK-Hookstep](https://github.com/apwillis1/JFNK-Hookstep): Jacobian-Free Newton-Krylov solver with Hookstep-trust-region approach, by Ashley P. Willis. It solves F(x) = 0, where F and x are n-vectors.
