@@ -2450,6 +2450,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 [Fortran Logging Library: Flogging](https://github.com/cmacmackin/flogging): provides an easy-to-use interface for logging events and errors in Fortran applications and libraries, by Chris MacMackin. Its use and functionality is similar to that of [logging](https://docs.python.org/2/library/logging.html) library in Python.
 
 ## Expression Parsers
+[calc](https://github.com/beliavsky/calc): interpreter that can handle scalars and 1D arrays, with access to intrinsics and statistical functions and plotting with gnuplot, by Beliavsky
+
 [calmat](https://github.com/hassaniriad/calmat): evaluates an expression or a set of expressions involving operations between matrices, vectors or scalars of any type (integer, real, complex, logical or character string), using a language borrowed from Matlab/Scilab (including two control structures: for loop and if-then-elseif constructs), by Riad Hassani
 
 [fortbite](https://github.com/FortranGoingOnForty/fortbite): command-line calculator that handles arbitrary precision arithmetic, complex numbers, and matrices, by Matthew Forrester Wolffe
