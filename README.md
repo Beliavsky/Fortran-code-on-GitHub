@@ -3215,6 +3215,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [gedatsu](https://github.com/nqomorita/gedatsu): graphs with embedded data subdivision utilities, by takumi308 and Naoki Morita
 
+[glf90w](https://github.com/gadjalin/glf90w): provides complete bindings for [GLFW](https://www.glfw.org/) version 3.4+, a multi-platform C library for OpenGL, OpenGL ES and Vulkan development on the desktop, by Gaétan J.A.M. Jalin. It is made so that users already accustomed to the C library can straightforwardly start writing equivalent Fortran code using the binding, with a few exceptions meant to better fit the Fortran programming style.
+
 [graffer](https://github.com/jtappin/graffer): interactive tool for generating plots of data and/or functions, by James Tappin. The original graffer was an IDL program. This version provides most of the same functionality in a Fortran program using gtk-fortran and plplot for the GUI and plotting respectively. To display functions gdl (gnudatalanguage) or IDL is required.
 
 [gtk-fortran](https://github.com/vmagnin/gtk-fortran): cross-platform library to build Graphical User Interfaces (GUI), by Vincent Magnin et al. Gtk-fortran is a partial GTK / Fortran binding 100% written in Fortran, thanks to the ISO_C_BINDING module for interoperability between C and Fortran. [gtk-fortran-extra](https://github.com/vmagnin/gtk-fortran-extra) has extra examples under an MIT license
