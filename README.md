@@ -3244,6 +3244,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [M_slices](https://github.com/urbanjost/M_slices): basic slice plot module based on M_draw(3f), by urbanjost. A 3-d surface is plotted by plotting slices through the volume which are parallel to the x-y plane.
 
+[OpenGL Mathematics For Fortran (GLMFF)](https://github.com/gadjalin/glmff): adaptation of the [glm](https://github.com/g-truc/glm) C++ mathematics library for graphics software based on the OpenGL Shading Language (GLSL) specifications, by Gaétan J.A.M. Jalin
+
 [ogpf](https://github.com/kookma/ogpf): Object-Based Interface to GnuPlot from Fortran, by kookma
 
 [pgex001](https://github.com/FraLaz1971/pgex001): pgplot examples, by Francesco Lazzarotto
