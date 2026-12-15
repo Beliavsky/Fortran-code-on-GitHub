@@ -2698,6 +2698,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [yajl-fort](https://github.com/nncarlson/yajl-fort): object-oriented interface to the YAJL C library, which is an event-driven parser for JSON data streams, by Neil Carlson
 
+[zarr-fortran](https://github.com/jacobwilliams/zarr-fortran): implementation of Zarr, the format for chunked, compressed N-dimensional arrays, by Jacob Williams. Read and write Zarr v2 and v3 arrays and groups.
+
 [zip-fortran](https://github.com/jacobwilliams/zip-fortran): read, write and modify ZIP archives, by Jacob Williams. Implements DEFLATE compression and decompression, ZIP64 support, and CRC checking.
 
 ## Finite Elements
