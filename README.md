@@ -1118,6 +1118,8 @@ and Dmitry Pavlov. It uses BFGS for local optimization and two different forms o
 
 [farena](https://github.com/dacarnazzola/farena): simple Fortran Arena Allocator for Real Arrays, by dacarnazzola. It supports arrays from rank 1-15, and will take either 32-bit or 64-bit integer dimensions for 1D requests.
 
+[fdata](https://github.com/Atlas-Foundation-Org/fdata): handy in-memory netCDF Dataset for 1-D arrays only (making it similar to a pandas DataFrame), by HvK Oklawingu. It is a modernized fork of the original [dataset1d](https://github.com/perrette/dataset1d) project by perrette.
+
 [fll](https://github.com/libm3l/fll): multi-level linked list library with parallel I/O, used in a project described in [Recent Developments in Fun3D and LoCi/CHEM CFD Codes Towards Multiphysics Modeling](https://arc.aiaa.org/doi/10.2514/6.2020-1033), by A. Jirasek and J. Seidel (2020)
 
 [for_fifo_queue](https://github.com/jordan4ibanez/for_fifo_queue): dense linked fifo queue, by jordan4ibanez. It is dense because it allows unlimited polymorphism in the queue without using additional indirection.
