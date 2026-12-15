@@ -2586,6 +2586,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [fortxarray](https://github.com/egiovan/fortxarray): lightweight, modern, object-oriented wrapper for NetCDF designed for seamless interoperability with Python's Xarray, by Edmondo Giovannozzi (ENEA). It abstracts NetCDF's complex C-style API into a simple, crash-safe Fortran type.
 
+[fortzip](https://github.com/lazy-fortran/fortzip): DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) compression and decompression with CRC-32 and Adler-32, by Christopher Albert
+
 [fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
 
 [fvtkhdf](https://github.com/nncarlson/fvtkhdf): library providing a high-level, object-oriented interface for generating VTKHDF files, a relatively new HDF5-based VTK file format used by ParaView, by Neil Carlson. It is designed for high-performance computing (HPC) applications, offering robust MPI-parallel output via HDF5, while also supporting serial workflows.
