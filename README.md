@@ -1818,6 +1818,10 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [Finite Element Heat and Mass Transfer Code: FEHM](https://github.com/lanl/FEHM): simulates groundwater and contaminant flow and transport in deep and shallow, fractured and un-fractured porous media throughout the US DOE complex. FEHM has been used in projects of national interest including Environmental Remediation of the Nevada Test Site, the LANL Groundwater Protection Program, geologic CO2 sequestration, Enhanced Geothermal Energy (EGS) programs, Oil and Gas production, Nuclear Waste Isolation, and Arctic Permafrost.
 
+[Finite Volume Community Ocean Model (FVCOM)](https://github.com/FVCOM-GitHub/FVCOM): designed to explore and simulate the physical, biological, geological, and chemical interaction processes over estuarine to global scales, particularly for regions characterized by irregular complex coastlines, islands, inlets, creeks, inter-tidal zones, and steep bottom topography, from the Marine Ecosystem Dynamics Modeling Laboratory.
+
+[Flexible Snow Model (FSM2)](https://github.com/RichardEssery/FSM2): multi-physics energy balance model of snow accumulation and melt, extending the Factorial Snow Model with additional physics, driving and output options. An associated preprint is [A Flexible Snow Model (FSM 2.1.0) including a forest canopy](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-2546/), by Richard Essery et al., <i>EGUsphere</i> (2024).
+
 [flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
 
 [FlowSieve_Fortran](https://github.com/raickhr/FlowSieve_Fortran): code for performing coarse-graining operations on a spherical surface. The approach is based on the methodology presented in the paper [Convolutions on the Sphere: Commutation with Differential Operators](https://link.springer.com/article/10.1007/s13137-019-0123-9), by Hussein Aluie, GEM - International Journal on Geomathematics, 10(1), 2019.
@@ -1839,8 +1843,6 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 [Fortran Tools For Soil Science Modeling](https://github.com/SIADSiM/FortranToolsForSoilScienceModeling): collection of scientific routines for soil science modeling, by Si Mokrane Siad. The modules focus on key processes such as soil moisture balance, infiltration, temperature dynamics, nutrient cycling, and soil respiration.
 
 [Framework for Aquatic Biogeochemical Models (FABM)](https://github.com/fabm-model/fabm): Fortran 2003 programming framework for biogeochemical models of marine and freshwater systems
-
-[Flexible Snow Model (FSM2)](https://github.com/RichardEssery/FSM2): multi-physics energy balance model of snow accumulation and melt, extending the Factorial Snow Model with additional physics, driving and output options. An associated preprint is [A Flexible Snow Model (FSM 2.1.0) including a forest canopy](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-2546/), by Richard Essery et al., <i>EGUsphere</i> (2024).
 
 [Functionally Assembled Terrestrial Ecosystem Simulator (FATES)](https://github.com/NGEET/fates): numerical terrestrial ecosystem model from NGEET
 
