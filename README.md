@@ -2676,6 +2676,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [rsfio](https://github.com/pkgpl/rsfio): [RSF file](https://reproducibility.org/wiki/Guide_to_RSF_file_format) input/output module, by Wansoo Ha, independent from [Madagascar](https://reproducibility.org/wiki/Main_Page). It can be used to read and write integer and single precision real and complex data in up to 9 dimensions, with a separate header text file.
 
+[sci-format-io](https://github.com/aminilia/sci-format-io): scientific I/O converters that read NetCDF-4 datasets and write Zarr v3 (zarr_format: 3) and WMO GRIB2 (Edition 2) files directly from scratch — paired with an automated read/write/storage efficiency benchmark and cross-language verification & validation suite (verified against zarr-python v3 and ECMWF ecCodes), by Amin Ilia
+
 [SDF_FORTRAN](https://github.com/Warwick-Plasma/SDF_FORTRAN): library for accessing files in the SDF (self-descibing file) format, by Keith Bennett et al.
 
 [Self-Baked-Fortran-NetCDF-Library](https://github.com/han190/Self-Baked-Fortran-NetCDF-Library): light-weight NetCDF C Library wrapper and an intermediate interface, by Han Tang. The major difference between this library and most of the other implementations (for example nc4fortran) is that this library is built on top of NetCDF C library directly.
