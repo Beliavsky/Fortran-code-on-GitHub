@@ -1820,7 +1820,7 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
 
-[FlowSieve_Fortran](https://github.com/raickhr/FlowSieve_Fortran): code for performing coarse-graining operations on a spherical surface. The approach is based on the methodology presented in the paper: [Convolutions on the Sphere: Commutation with Differential Operators](https://link.springer.com/article/10.1007/s13137-019-0123-9), by Hussein Aluie, GEM - International Journal on Geomathematics, 10(1), 2019.
+[FlowSieve_Fortran](https://github.com/raickhr/FlowSieve_Fortran): code for performing coarse-graining operations on a spherical surface. The approach is based on the methodology presented in the paper [Convolutions on the Sphere: Commutation with Differential Operators](https://link.springer.com/article/10.1007/s13137-019-0123-9), by Hussein Aluie, GEM - International Journal on Geomathematics, 10(1), 2019.
 
 [FMTT_Parallel](https://github.com/nqdu/FMTT_Parallel): parallel version of [FMTT](http://www.iearth.org.au/codes/FMTT): Fast Marching Teleseismic Tomography, from nqdu
 
