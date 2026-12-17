@@ -4509,6 +4509,8 @@ providing interfaces for using the late M. J. D. Powell's derivative-free optimi
 
 [simulated-annealing](https://github.com/jacobwilliams/simulated-annealing): Simulated Annealing with Modern Fortran by Jacob Williams
 
+[sqpopt](https://github.com/jacobwilliams/sqpopt): modular sequential quadratic programming solver for large, sparse nonlinear optimization problems, by Jacob Williams
+
 [StochOptim](https://github.com/keurfonluu/StochOptim): object-oriented routines to sample a parameter model space and optimize objective functions:
 Metropolis-Hastings algorithm, Differential Evolution, Particle Swarm Optimization, Competitive Particle Swarm Optimization, and Covariance Matrix Adaptation - Evolution Strategy, by Keurfon Luu. Also [EvoSeis](https://github.com/keurfonluu/EvoSeis), a software package for earthquake seismology using evolutionary algorithms as optimization methods.
 
