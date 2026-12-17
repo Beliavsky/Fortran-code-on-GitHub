@@ -5636,6 +5636,8 @@ schuurman-group. Also [General Reference Configuration Interaction package (GRAC
 ## Root Finding
 [amiller-polynomial-zeros](https://github.com/Beliavsky/amiller-polynomial-zeros): Aberth polynomial-root algorithm of Dario A. Bini, adapted to the quadruple-precision interfaces used by Alan Miller, packaged by Beliavsky
 
+[avw](https://github.com/jaurentz/avw): polynomial root finders based on fast companion matrix eigensolvers, associated with the paper [Fast computation of zeros of polynomials via factorization of the companion matrix](https://epubs.siam.org/doi/abs/10.1137/120865392), by Jared L. Aurentz, Raf Vandebril and David S. Watkins, SIAM Journal on Scientific Computing (2013)
+
 [FORTRAN-Roots](https://github.com/bryand4140/FORTRAN-Roots): subroutines to find the roots of a single-valued function within a bounded interval, using a combination of Brent's method, the secant method, and interpolation, and to find the real and complex roots of an nth-degree polynomial, by Bryan Durham
 
 [GetRootsF](https://github.com/physicsfan/GetRootsF): routines for finding the roots of linear/non-linear equations, with or without derivative information, by Andrew Senchuk
