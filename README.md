@@ -3520,6 +3520,8 @@ For many practically useful two-variable functions ("sign-regular kernels"), Ker
 
 [bddcml](https://github.com/sistek/bddcml): massively parallel solver of systems of linear equations using Multilevel Balancing Domain Decomposition based on Constraints (BDDC), by sistek
 
+[Bidiagonal updating algorithms (BDUP)](https://github.com/johannesbrust/bdup): algorithms to use Givens rotations to restore the updated bidiagonal to new bidiagonal again and to use a compact representation of Householder reflectors, by Johannes J. Brust. A related preprint is [Fast and Accurate SVD-Type Updating in Streaming Data](https://arxiv.org/abs/2509.02840), by Johannes J. Brust and Michael A. Saunders.
+
 [BLAS77Interface](https://github.com/foxtran/BLAS77Interface/): modules and wrappers for BLAS and LAPACK routines, by foxtran and acidicMercury8. The goal is to expose all BLAS/LAPACK interfaces through type-safe Fortran modules, enabling safer usage of BLAS/LAPACK and optional masking or renaming of BLAS/LAPACK symbols.
 
 [blas-interface](https://github.com/awvwgk/blas-interface): interface declarations for basic linear algebra subprograms, by Sebastian Ehlert
