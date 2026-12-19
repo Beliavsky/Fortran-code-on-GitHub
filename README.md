@@ -3246,6 +3246,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [KVS.fortran](https://github.com/vizlab-kobe/KVS.fortran): interface by Naohisa Sakamoto and Go Tamura to the [Kyoto Visualization System](https://github.com/naohisas/KVS) (KVS) for scientific simulation data sets
 
+[kwxFortran](https://github.com/KeyWorksRW/kwxFortran): language bindings for wxWidgets via kwxFFI, enabling cross-platform GUI applications that render with native controls on Windows, macOS, and Linux, by Randalphwa. In addition to interface declarations mapping directly to the kwxFFI C function exports, it provides wrappers with automatic string conversion, type safety, and sensible defaults.
+
 [libgnuplot-fortran](https://github.com/JoseAntonioLattice/libgnuplot-fortran): routines for plotting inside Fortran using Gnuplot, by JoseAntonioLattice
 
 [M_attr](https://github.com/urbanjost/M_attr): set terminal text attributes using ANSI escape sequences
