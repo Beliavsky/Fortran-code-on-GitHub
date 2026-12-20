@@ -4614,6 +4614,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Framework for Extensible Asynchronous Task Scheduling (FEATS)](https://github.com/sourceryinstitute/FEATS): project to develop a parallel Fortran 2018 asynchronous, task-scheduling framework for use in a range of applications, from sourceryinstitute
 
+[ftask](https://github.com/jacobwilliams/ftask): library for running tasks asynchronously, by Jacob Williams. Tasks and the dependencies between them form a directed acyclic graph (DAG), and with OpenMP, a task starts as soon as all of its dependencies have finished and a thread is free, so independent branches of the graph run in parallel.
+
 [FUN_parallel_examples](https://github.com/BerkeleyLab/FUN_parallel_examples): examples of parallel programming using coarrays, `do concurrent`, MPI, and OpenMP, by Brad Richardson
 
 [GPU programming with OpenMP offloading](https://github.com/csc-training/openmp-offload): exercises and other material for [course](https://events.prace-ri.eu/event/1273/), by Jussi Enkovaara et al.
