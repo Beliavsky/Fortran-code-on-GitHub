@@ -843,6 +843,8 @@ simulating and forecasting meteorological phenomena.
 
 [flavanaly](https://github.com/degawa/flavanaly): wrapper for [Fortran-stdlib logger](https://stdlib.fortran-lang.org/page/specs/stdlib_logger.html) that enhances log messages with purpose classification and message categorization, by Tomohiro Degawa
 
+[Flint](https://github.com/marshallward/flint): command-line tool for exploring and maintaining source code, by Marshall Ward et al. One can use it to find where a name appears, see how a module is organized, review formatting changes, or generate reference pages from source comments.
+
 [format-fortran](https://github.com/jmriff/format-fortran): lightweight pretty-printer (indenter) for free-form Fortran source code, by J. Riff
 
 [fortcache](https://github.com/lazy-fortran/fortcache): compiler cache for Fortran, by Christopher Albert. It wraps a gfortran compilation, keys it by the compiler, the arguments, the (preprocessed) source, its include files and the module files it uses, and restores the stored object and module files when nothing changed.
