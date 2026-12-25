@@ -1199,6 +1199,8 @@ derived types that mimic tensor fields and differential and integral operators f
 
 [gFTL](https://github.com/Goddard-Fortran-Ecosystem/gFTL): provides a mechanism to easily create robust containers and associated iterators which can be used within Fortran applications, from Goddard-Fortran-Ecosystem. The primary methods are intended to be as close to their C++ STL analogs as possible. Also see [gFTL-shared](https://github.com/Goddard-Fortran-Ecosystem/gFTL-shared)
 
+[grizzly](https://github.com/samharrison7/grizzly): native library for tabular data analysis and manipulation using pandas-, Polars- and Arrow-like dataframes, by Sam Harrison. Supported types are int32, int64, real32, real64, logical and string.
+
 [hashmap_f90](https://github.com/jordan4ibanez/hashmap_f90): bindings to [hashmap.c](https://github.com/tidwall/hashmap.c), by jordan4ibanez
 
 [hashtable](https://github.com/jvdp1/hashtable): hash tables by Jeremie Vandenplas based on the function hashword in [lookup3.c](http://burtleburtle.net/bob/c/lookup3.c) by Bob Jenkins. Five derived types are available, for character, integer, and real scalars, and for integer and real arrays
