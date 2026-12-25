@@ -2747,6 +2747,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [FEM](https://github.com/viktorrobin/FEM): finite element modelling in Fortran for structural problems, solid mechanics, geotechnic and artificially structured soil, by Victor Robin
 
+[fem_solver](https://github.com/jchristopherson/fem_solver): library for building and solving finite element models, by Jason Christopherson. It includes formulations for thermal, electrical, electrostatic, and structural problems, backed by shared mesh, assembly, constraint, and solver tools.
+
 [Finite Element Multiphysics PARallel solvers (FEMPAR)](https://github.com/fempar/fempar): scientific software for the simulation of problems governed by partial differential equations (PDEs). It provides a set of state-of-the-art numerical discretizations, including finite element methods, discontinuous Galerkin methods, XFEM, and spline-based functional spaces.
 
 [fortfem](https://github.com/lazy-fortran/fortfem): library for finite-element and boundary-element methods, with structure-preserving (finite-element exterior calculus) discretisations, open-boundary operators and sparse direct solves, by Christopher Albert et al.
