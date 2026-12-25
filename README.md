@@ -5182,6 +5182,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Quantum Annealing Machine Emulator](https://github.com/camsenec/qa-emulator): quantum annealing simulation on SpinGlass model using Path Integral Monte Carlo method, by Tomoya Tanaka
 
+[QuantumGeneralModule](https://github.com/l1Ha/QuantumGeneralModule): library for quantum dynamics, including discrete variable representation (DVR), split-operator and Krylov wavepacket propagation, quantum scattering, high-harmonic generation, nonadiabatic dynamics, and molecular rovibrational calculations, by Hao Li. Includes a companion Python analysis package and supports OpenMP and optional GPU acceleration.
+
 [quasielasticbayes](https://github.com/mantidproject/quasielasticbayes): Python wrappers by Rob Applin et al. for Fortran routines that perform Bayesian analysis on quasi-elastic neutron-scattering data, originally by Devinder Sivia
 
 [raytracer_3D](https://github.com/ceden/raytracer_3D): simulates the radiative energy transfer equation for internal gravity waves in 6 dimensions, by ceden
