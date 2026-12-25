@@ -4243,6 +4243,8 @@ ACM Trans. Math. Softw. (2023).
 
 [rational_number](https://github.com/art-rasa/rational_number): procedures for rational numbers, such as arithmetic operations, conversion to and from real variables, and conversion to a string, by art-rasa
 
+[rgsafemath](https://github.com/OmniPotentRPC/rgsafemath): interface to a Rust numerical library providing compensated and reproducible summation and dot products, error-bounded matrix multiplication using the Ozaki scheme, and accurate elementary and special functions, by Rohit Goswami
+
 [rpn-calc-fortran](https://github.com/scivision/rpn-calc-fortran): Fortran 2018 Reverse Polish Notation (RPN) calculator from scivision. Over 100 functions not in standard Fortran
 
 [SciFort](https://github.com/Beliavsky/scifort): almost all algorithms of SciPy, by Beliavsky. It provides probability distributions, special functions, statistical methods, and numerical tools for integration, interpolation, optimization, linear algebra, and signals.
