@@ -1227,6 +1227,8 @@ derived types that mimic tensor fields and differential and integral operators f
 
 [murmur3f](https://github.com/marshallward/murmur3f): implementation of Murmur3, a non-cryptographic hash function, by Marshall Ward
 
+[parameter-list](https://github.com/nncarlson/parameter-list): library providing a hierarchical, type-safe container of named values for passing configuration options and structured input data between software components, by Neil Carlson. Parameter lists can be nested to mirror the structure of an application.
+
 [PolyCon](https://github.com/cmacmackin/PolyCon): abstract container derived type which can be used as a sort of unlimited polymorphic entity whose contents are retrievable with type-guards, by Chris MacMackin. Different subclasses are created in order to hold different data-types.
 
 [repot](https://github.com/degawa/repot): abstract data types designed for the repository pattern for reading configuration files in Fortran, by Tomohiro Degawa. The repository pattern is a design pattern that makes an object persistent in a repository and reconstructs it from the repository. [Repot_examples](https://github.com/degawa/repot_examples) has practical usage examples.
