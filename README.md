@@ -4884,6 +4884,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [SuperChic](https://github.com/LucianHL/SuperChic): Monte Carlo event generator for central exclusive production, by LucianHL
 
+[thermalfunctions](https://github.com/thomasbiekoetter/thermalfunctions): package that computes thermal one-loop functions in 4D finite-temperature quantum field theory, by Thomas Biekötter. It provides both exact numerical evaluation and fast spline-interpolated approximations for bosonic and fermionic thermal functions.
+
 [USP-JEWEL](https://github.com/leo-barreto/USP-JEWEL): Jet propagation (currently done using an unofficial modification of [JEWEL](https://github.com/leo-barreto/jewel)) in realistic viscous hydrodynamics modeled using vUSPhydro, by Leonardo Barreto de Oliveira Campos
 
 [vbfnlo](https://github.com/vbfnlo/vbfnlo): fully flexible parton level Monte Carlo program for the simulation of vector boson fusion, double and triple vector boson production in hadronic collisions at next-to-leading order in the strong coupling constant
