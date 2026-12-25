@@ -2448,8 +2448,6 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [openfast](https://github.com/OpenFAST/openfast): NREL-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes
 
-[pyAVL](https://github.com/joanibal/pyAVL): stripped down version of Mark Drela and Harold Youngren's famous [AVL](https://web.mit.edu/drela/Public/web/avl/) code for the aerodynamic and flight-dynamic analysis of rigid aircraft of arbitrary configuration, wrapped in Python with f2py by Josh Anibal. This allows one to more easily conduct large parameter sweeps in AVL or to include AVL into a larger model.
-
 [Reference OpenSource Controller (ROSCO) for wind turbine applications](https://github.com/NREL/ROSCO): modular and fully adaptable baseline wind turbine controller to the scientific community, from NREL. Because of the open character and modular set-up, scientists are able to collaborate and contribute in making continuous improvements to the code.
 
 [Radar_ElectroOptical_Simulation](https://github.com/bgin/Radar_ElectroOptical_Simulation): models and simulates the inner workings of Radar systems, Electro-Optical active and passive sources of IR radiation, and missile guidance systems, by Bernard Gingold
@@ -4227,8 +4225,6 @@ fast lightweight functions that return only the final AGM value, and type-bound 
 [Numerical-Methods](https://github.com/Manan-Rawat/Numerical-Methods): codes for course in numerical methods, including linear equations, finding roots, eigenvalue problems, interpolation and approximation, numerical integration and differentiation, random numbers, and Monte Carlo, by Manan Rawat and H. M. Antia. Codes from Antia's book are [here](https://www.tifr.res.in/~antia/nmse3.html) and archived [here](https://github.com/Beliavsky/antia_numerical_methods).
 
 [Numerical_utilities](https://github.com/osada-yum/Numerical_utilities): Kahan algorithms for the sum, variance, and covariance, using MPI, by osada-yum
-
-[Numeric Library for Modern Fortran](https://github.com/degawa/fortran-numeric): scope: Integer (handling integer constants, digits, convert to string with format);  Real (handling real constants, convert to string with format); Non-number (handling quiet nan and positive/negative inf as constants, check whether an array of floating-point numbers has at least one quiet nan, positive/negative inf value), by Tomohiro Degawa
 
 [Numeric Modern Fortran (numfor)](https://github.com/numericfor/numfor): has submodules <b>Utils</b> with basic, non-specific, functionality used in many scientific programs, <b>Array_utils</b> with basic functionality to work with arrays, including generation of grids, search of elements and sorting, <b>Interpolate</b> with routines to perform interpolation, fitting of data, and some work on polynomials, and <b>Integrate</b> with routines to perform integration of real and complex functions, and of sampled data.
 
@@ -6162,8 +6158,6 @@ series (or its logs) is described by a linear combination of regressors, and the
 [fortran-unit-test](https://github.com/dongli/fortran-unit-test): unit test library in Fortran to encourage scientific programmer to write tests, by dongli
 
 [Fortran-Unit-Test](https://github.com/richmorrison/Fortran-Unit-Test): shows how to link Fortran code with C/C++ and a testing framework such as Google Test, by Rich Morrison
-
-[Fortran_UnitTest](https://github.com/zhenkunl/Fortran_UnitTest): unit test library based on OOP, by zhenkunl. It is strongly inspired by Zofu, and its output format is derived from [fortran-unit-test](https://github.com/dongli/fortran-unit-test).
 
 [Fortran Unit Test Library](https://github.com/zhenkunl/Fortran_UnitTest): pure Fortran library using Object-Oriented Programming (OOP), by zhenkunl. It is strongly inspired by [Zofu](https://github.com/acroucher/zofu), and its output format is derived from [fortran-unit-test](https://github.com/dongli/fortran-unit-test). 
 
