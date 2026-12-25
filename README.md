@@ -2428,6 +2428,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [leparagliding](https://github.com/looooo/leparagliding): paragliding design software, by lorenz
 
+[linkage](https://github.com/jchristopherson/linkage): library for the kinematics and dynamics of rigid-body mechanisms, by Jason Christopherson. After describing the links, where they connect, and what drives them, one can then trace a four-bar coupler path, predict how an arm responds to a motor torque, or calculate the torque and bearing loads needed to follow a prescribed motion.
+
 [minimal-dx](https://github.com/dmey/minimal-dx): library for simulating the performance of single air-cooled cooling and heating direct expansion (DX) coils -- i.e. a model for a very simple air-to-air air conditioner (AC) and heat pump (HP). MinimalDX is based on [EnergyPlus](https://energyplus.net/)'s Single-Speed Electric DX Air Cooling Coil and Single-Speed DX Heating Coil Standard Ratings models.
 
 [MPM3D-F90](https://github.com/xzhang66/MPM3D-F90): simplified Fortran 90 version of MPM3D that serves as the companion open source code for the book X Zhang, Z Chen, Y Liu. [The Material Point Method - A Continuum-Based Particle Method for Extreme Loading Cases](https://www.elsevier.com/books/the-material-point-method/zhang/978-0-12-407716-4). Academic Press, 2016
