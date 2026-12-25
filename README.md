@@ -1411,6 +1411,8 @@ direct forcing immersed boundary method for simulation of flow around solid obje
 
 [LPPM](https://github.com/pbosler/LPPM): Lagrangian Particle-Panel Method for solving the barotropic vorticity equation and the advection equation on the sphere and in the plane. Associated paper: P. Bosler, L. Wang, R. Krasny, and C. Jablonowski, 2014, [A Lagrangian particle/panel method for the barotropic vorticity equation on a rotating sphere](https://iopscience.iop.org/article/10.1088/0169-5983/46/3/031406), Fluid Dynamics Research, 46 : 031406.
 
+[LSA_Rayleigh_Fortran](https://github.com/abelokoj/LSA_Rayleigh_Fortran): analysis code and data behind the dissertation "Global Linear Stability Analysis of Capillary-Driven Interfacial Instability: A Jacobian-Free Approach", by Abel Okojunu
+
 [Lubrication-Dynamics-Biviscous](https://github.com/BCAM-CFD/Lubrication-Dynamics-Biviscous): code for suspensions in Newtonian and biviscous matrices with a lubrication dynamics model, associated with paper [Numerical investigation of the rheological behavior of a dense particle suspension in a biviscous matrix using a lubrication dynamics method](https://www.sciencedirect.com/science/article/abs/pii/S037702572030080X), by S.S. Prasanna Kumar et al., Journal of Non-Newtonian Fluid Mechanics (2020).
 
 [MagIC](https://github.com/magic-sph/magic): simulates fluid dynamics in a spherical shell. MagIC solves for the Navier-Stokes equation including Coriolis force, optionally coupled with an induction equation for Magneto-Hydro Dynamics (MHD), a temperature (or entropy) equation and an equation for chemical composition under both the anelastic and the Boussinesq approximations.
