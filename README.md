@@ -2614,6 +2614,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [HDF5_utils](https://github.com/jterwin/HDF5_utils): high level interface to HDF5, by Justin Erwin. The library aims to abstract most of the HDF5 types, read/write datasets of multiple types and ranks, read/write full assumed-shape arrays, remove the need to pass dimensions, read/write attributes to file/group/datasets, provide the ability to create groups, access datasets by either absolute or relative path, check if a dataset/object exists, and get rank and size of a dataset, either to check dimensions or to allocate array before reading.
 
+[Hierarchical Data Format in Fortran (HDFor)](https://github.com/szaghi/HDFor): reader and writer of the HDF5 file format, creating files that h5dump, h5py and ParaView open, by Stefano Zaghi. It is faster than HDF5 library 2.3.0.
+
 [High Performance Parallel Data Interface to HDF5 (h5part)](https://github.com/zoziha/h5part): interface to the structured HDF5 data format that stores multiple time-step data for particle simulation scenarios and can be used for ParaView / VisIt visualization, by zoziha
 
 [IO Fortran Library](https://github.com/acbbullock/IO-Fortran-Library): module providing high level routines for doing internal and external IO, by Austin C. Bullock. In particular, the module provides a handful of generic interfaces for performing string-based and array-based IO that are useful for recording program data, reading data into programs, and for writing formatted logs and output. 
