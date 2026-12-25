@@ -951,6 +951,8 @@ simulating and forecasting meteorological phenomena.
 
 [CDMSreader](https://github.com/banana-bred/CDMSreader): reads molecular transition data from the Cologne Database for Molecular Spectroscopy (CDMS) catalogue to determine the radiative lifetimes of the various states involved in the transitions, by banana-bred
 
+[Chemical Graph Theory Library (chemGTlib)](https://github.com/edugirao/chemGTlib): aims to support the study of periodic and finite networks using graph-theory tools, by Eduardo Girao. Its development was motivated by the study of molecular systems, and it comprises tools for basic tasks and more elaborate problems such as searching and listing all perfect matching configurations for a general graph; cycle search; and finding alternating cycles in perfect matching configurations.
+
 [chemfiles.f03](https://github.com/chemfiles/chemfiles.f03): Fortran 2003 binding to the [chemfiles](https://github.com/chemfiles/chemfiles) library, by Guillaume Fraux et al.
 
 [Chemical Mechanism Integrator (Cminor)](https://github.com/rug-l/Cminor): package for the computational simulation of skeletal and detailed chemical kinetic systems derived from atmospheric and combustion chemistry, by Levin Rug and Willi Schimmel
