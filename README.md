@@ -3476,6 +3476,8 @@ multithreaded rendering, post-processing with OpenCV, several built-in useful fu
 
 [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran): Multidimensional B-Spline Interpolation of Data on a Regular Grid, by Jacob Williams
 
+[cubicsplines](https://github.com/thomasbiekoetter/cubicsplines): package for one-dimensional cubic spline interpolation, including evaluation of the function value, first derivative, and second derivative, by Thomas Biekötter. It is numerically robust and thread-safe.
+
 [Delaunay Density Diagnostic (DDD)](https://github.com/LLNL/ddd): general purpose, computational approach to detecting the geometric scale of real-valued functions over a fixed domain using a deterministic interpolation technique from computational geometry. Associated paper: [Algorithm 1049: The Delaunay Density Diagnostic](https://dl.acm.org/doi/10.1145/3700134), by Andrew Gillette et al., ACM Transactions on Mathematical Software (2024).
 
 [DelaunaySparse](https://github.com/vtopt/DelaunaySparse): interpolation in medium to high dimensions via a sparse subset of the Delaunay triangulation, from vtopt
