@@ -3798,6 +3798,8 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [EXCEED-DM](https://github.com/tanner-trickle/EXCEED-DM): EXtended Calculation of Electronic Excitations for Direct detection of Dark Matter, by tanner-trickle
 
+[FEV-tools](https://github.com/edugirao/FEV-tools): collection of tools to work with embedding tensors representing 3-regular graphs (analogous to 2D nanocarbon structures made solely of tricoordinated atoms), by Eduardo Girao. Deals with a simple .fev tensor format and with related .flg/.fcs formats associated to more complex entities describing the 3-regular graphs (flag graph/faces info set).
+
 [Finite Element Polycrystal Plasticity (FEPX)](https://github.com/acmelab-ua/FEPX): parallel finite element-based elasto-viscoplastic framework for use in modeling large deformations of polycrystalline aggregates, from acmelab-ua
 
 [gbXstallography](https://github.com/gr20cmu/gbXstallography): programs used to compute and plot distributions of grain boundary properties, by Gregory S. Rohrer et al. More information is [here](http://mimp.materials.cmu.edu/rohrer/gbXstallography/).
