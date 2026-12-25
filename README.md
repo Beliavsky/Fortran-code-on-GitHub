@@ -3246,6 +3246,8 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [fplot](https://github.com/jchristopherson/fplot): provides a convenient interface for plotting with Gnuplot, by jchristopherson
 
+[fplot.cli](https://github.com/davidpfister/fplot.cli): saves fplotlib figures as JSON, and draws them from the command line, by David Pfister
+
 [fplotlib](https://github.com/fortran-lang/fplotlib): plotting library with a pylab-style API, writing SVG, PNG, PDF and EPS, by Ondřej Čertík and José Alves
 
 [fplt](https://github.com/sebastian-mutz/fplt): scientific plotting library for producing high-quality ("publication-ready") figures quickly by leveraging the GMT(Generic Mapping Tools) C-API and Fortran's derived types, by Sebastian G. Mutz. FPLT includes procedures for producing geographical maps, xy-plots, heat maps, animated figures, and more.
