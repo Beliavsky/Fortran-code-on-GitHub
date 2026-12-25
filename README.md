@@ -1687,6 +1687,8 @@ Environmental Modelling & Software (2022)
 
 [Biome Ecological strategy simulator (BiomeESS)](https://github.com/wengensheng/BiomeESS): model in which vegetation is represented as plant functional types sampled from high dimensional spaces of combined plant traits that can consistently coexist in plant individuals. Reference: Weng, E., Dybzinski, R., Farrior, C. E., and Pacala, S. W.: "Competition alters predicted forest carbon cycle responses to nitrogen availability and elevated CO2: simulations using an explicitly competitive, game-theoretic vegetation demographic model", Biogeosciences, 16, 4577–4599, https://doi.org/10.5194/bg-16-4577-2019, 2019.
 
+[boast3-revived](https://github.com/jaimeambrus/boast3-revived): three-dimensional, three-phase black-oil reservoir simulator written in Fortran 77 for the U.S. Department of Energy, ported to work with gfortran and LLVM flang on Linux and Windows, by Jaime Ambrus
+
 [buoyant-tracers](https://github.com/jmeach97/buoyant-tracers): code for buoyant tracer simulations, by jmeach97
 
 [Calypso](https://github.com/geodynamics/calypso): performs magnetohydrodynamics (MHD) simulation in a rotating spherical shell, modeled as Boussinesq fluid driven by thermal or compositional buoyancy, by Hiro Matsui
