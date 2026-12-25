@@ -4536,6 +4536,8 @@ Metropolis-Hastings algorithm, Differential Evolution, Particle Swarm Optimizati
 
 [VTMOP: Solver for Blackbox Multiobjective Optimization Problems](https://github.com/vtopt/VTMOP): package containing a robust, portable solver and a flexible framework for solving MOPs, by Tyler Chang and Layne Watson. Designed for for efficiency and scalability to an arbitrary number of objectives, VTMOP attempts to generate uniformly spaced points on a (possibly nonconvex) Pareto front with minimal cost function evaluations.
 
+[zuprima](https://github.com/pedrobtz/zuprima): R package calling Fortran to minimize a function of several variables from its values alone, with Powell’s five derivative-free solvers as [PRIMA](https://github.com/libprima/prima) implements them, by Pedro Baltazar
+
 ## Parallel Programming
 [ACM40640-PH504](https://github.com/ICHEC-learn/ACM40640-PH504): Introduction to HPC and Parallel Programming Module, by Buket Benek Gursoy et al.
 
