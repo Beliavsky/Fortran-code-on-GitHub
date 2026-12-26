@@ -1,0 +1,312 @@
+category,subcategory
+Earth Science,Seismic Wave Propagation and Synthetic Seismograms
+Earth Science,"Earthquake Location, Source, and Hazard"
+Earth Science,"Seismic Tomography, Inversion, and Data Processing"
+Earth Science,"Gravity, Magnetics, and Electromagnetics"
+Earth Science,"Geodesy, Tides, and Sea Level"
+Earth Science,Geodynamics and Tectonics
+Earth Science,"Volcanology, Petrology, and Geochemistry"
+Earth Science,"Geomorphology, Landslides, and Mass Flows"
+Earth Science,Tsunamis
+Earth Science,Ocean Circulation and Physical Oceanography
+Earth Science,Ocean Waves and Coastal Processes
+Earth Science,Marine and Aquatic Biogeochemistry
+Earth Science,"Hydrology: Catchments, Rivers, and Floods"
+Earth Science,Groundwater and Subsurface Flow
+Earth Science,"Lakes, Estuaries, and Water Quality"
+Earth Science,"Atmospheric Chemistry, Aerosols, and Air Quality"
+Earth Science,Atmospheric Dynamics and Physics
+Earth Science,Radiative Transfer and Remote Sensing
+Earth Science,"Upper Atmosphere, Geomagnetism, and Space Physics"
+Earth Science,"Cryosphere: Ice Sheets, Sea Ice, and Snow"
+Earth Science,Land Surface and Terrestrial Ecosystems
+Earth Science,"Agriculture, Forestry, and Soils"
+Earth Science,Wildland Fire
+Earth Science,Earth System Models and Frameworks
+Earth Science,"GIS, Coordinates, and Grids"
+Earth Science,"Data Assimilation, Interpolation, and Geostatistics"
+Earth Science,Other
+Astronomy and Astrophysics,"Astrometry, Ephemerides, and Positional Astronomy"
+Astronomy and Astrophysics,Astrodynamics and Spacecraft Orbits
+Astronomy and Astrophysics,N-body and Solar System Dynamics
+Astronomy and Astrophysics,"Stellar Structure, Evolution, and Compact Objects"
+Astronomy and Astrophysics,"Supernovae, Nuclear Astrophysics, and Neutrinos"
+Astronomy and Astrophysics,Hydrodynamics and MHD Simulation Codes
+Astronomy and Astrophysics,Cosmology and Large-Scale Structure
+Astronomy and Astrophysics,"Galaxies, Star Clusters, and Stellar Populations"
+Astronomy and Astrophysics,"Radiative Transfer, Spectra, and Astrochemistry"
+Astronomy and Astrophysics,Planetary Science and Exoplanets
+Astronomy and Astrophysics,Solar Physics and Heliosphere
+Astronomy and Astrophysics,"Magnetospheres, Ionospheres, and Space Weather"
+Astronomy and Astrophysics,"Data Reduction, Imaging, and Analysis"
+Astronomy and Astrophysics,Other
+Physics,Strongly Correlated Systems and Quantum Many-Body Methods
+Physics,"Electronic Structure, Band Topology, and Transport"
+Physics,Phonons and Lattice Dynamics
+Physics,Magnetism and Spin Systems
+Physics,Quantum Dynamics and Atomic and Molecular Physics
+Physics,Nuclear Physics and Nuclear Data
+Physics,Radiation and Neutral Particle Transport
+Physics,Optics and Photonics
+Physics,Electromagnetics and Integral Equation Methods
+Physics,Plasma and Charged-Particle Simulation
+Physics,"Diffraction, Microscopy, and Scattering Data"
+Physics,"Statistical Physics, Soft Matter, and Monte Carlo"
+Physics,Thermodynamics and Material Properties
+Physics,"Physical Constants, Units, and Angular Momentum"
+Physics,Quantum Information and Machine Learning
+Physics,"Classical Mechanics, Relativity, and Teaching Codes"
+Physics,Other
+Computational Fluid Dynamics,General-Purpose CFD Frameworks
+Computational Fluid Dynamics,Compressible Flow and Gas Dynamics
+Computational Fluid Dynamics,"Aerodynamics, Airfoils, and Panel Methods"
+Computational Fluid Dynamics,Turbulence: DNS and LES
+Computational Fluid Dynamics,"High-Order Methods: DG, Spectral Element, Flux Reconstruction"
+Computational Fluid Dynamics,Lattice Boltzmann Methods
+Computational Fluid Dynamics,Multiphase and Particle-Laden Flows
+Computational Fluid Dynamics,"Particle, SPH, and Vortex Methods"
+Computational Fluid Dynamics,Magnetohydrodynamics and Rotating Convection
+Computational Fluid Dynamics,Educational and Simple Solvers
+Computational Fluid Dynamics,"CFD Utilities, Data Formats, and Coupling"
+Computational Fluid Dynamics,"Stability, Adjoint, and Sensitivity Analysis"
+Computational Fluid Dynamics,"Free-Surface, Marine, and Environmental Flows"
+Computational Fluid Dynamics,Other
+Quantum Chemistry and Electronic Structure,Plane-Wave and Solid-State DFT Codes
+Quantum Chemistry and Electronic Structure,Molecular Quantum Chemistry Packages
+Quantum Chemistry and Electronic Structure,"Hartree-Fock, Integrals, and Teaching Codes"
+Quantum Chemistry and Electronic Structure,Correlated Wavefunction Methods
+Quantum Chemistry and Electronic Structure,Quantum Monte Carlo
+Quantum Chemistry and Electronic Structure,"GW, Many-Body Perturbation Theory, and Spectroscopy"
+Quantum Chemistry and Electronic Structure,DMFT and Quantum Impurity Solvers
+Quantum Chemistry and Electronic Structure,Tight-Binding and Semiempirical Methods
+Quantum Chemistry and Electronic Structure,Interatomic and Machine-Learning Potentials
+Quantum Chemistry and Electronic Structure,Atomic Structure and Relativistic Methods
+Quantum Chemistry and Electronic Structure,"Post-Processing, Analysis, and Interfaces"
+Quantum Chemistry and Electronic Structure,Wannier Functions and Brillouin-Zone Tools
+Quantum Chemistry and Electronic Structure,"Solvation, Embedding, and Dispersion Corrections"
+Quantum Chemistry and Electronic Structure,Electronic Structure Libraries and Solvers
+Quantum Chemistry and Electronic Structure,"Chemical Dynamics, Kinetics, and Molecular Spectra"
+Quantum Chemistry and Electronic Structure,Other
+General Purpose,Multi-Purpose Utility Libraries
+General Purpose,Command-Line and Input File Parsing
+General Purpose,Timing
+General Purpose,"Operating System, Files, and Processes"
+General Purpose,Terminal Applications and Interactive Tools
+General Purpose,Logging and Exception Handling
+General Purpose,"Data Structures, Algorithms, and Design Patterns"
+General Purpose,"Encoding, Hashing, and Compression"
+General Purpose,Language Extensions and Portability
+General Purpose,JSON and HTTP
+General Purpose,Other
+Linear Algebra,BLAS and LAPACK Implementations and Interfaces
+Linear Algebra,Dense Eigenvalue and SVD Solvers
+Linear Algebra,Sparse Matrix Formats and Operations
+Linear Algebra,Sparse Direct Solvers
+Linear Algebra,"Iterative Solvers, Preconditioners, and Sparse Eigensolvers"
+Linear Algebra,Parallel and Distributed Linear Algebra
+Linear Algebra,Low-Rank Approximation and Tensors
+Linear Algebra,Least Squares
+Linear Algebra,Matrix Functions and Matrix Equations
+Linear Algebra,General Matrix Libraries and Teaching Codes
+Linear Algebra,Factorization Updates and Structured Matrices
+Linear Algebra,Other
+Statistics,General Statistics Libraries
+Statistics,Regression and Variable Selection
+Statistics,Bayesian Inference and MCMC
+Statistics,Curve and Spline Fitting
+Statistics,Probability Distributions
+Statistics,"Multivariate Analysis, Clustering, and Mixture Models"
+Statistics,Survival Analysis and Biostatistics
+Statistics,Robust and Nonparametric Methods
+Statistics,Missing Data and Imputation
+Statistics,"Geostatistics, Spatial Statistics, and Data Assimilation"
+Statistics,Statistical Genetics
+Statistics,Resampling and Error Analysis
+Statistics,Other
+File I/O,NetCDF
+File I/O,HDF5
+File I/O,JSON
+File I/O,"YAML, TOML, INI, Namelists, and Input Files"
+File I/O,"CSV, Delimited Text, and Tables"
+File I/O,Binary Files and Serialization
+File I/O,Compression and Archives
+File I/O,Domain-Specific File Formats
+File I/O,General I/O Utilities
+File I/O,Other
+Optimization,Unconstrained and Bound-Constrained Optimization
+Optimization,Constrained Nonlinear Programming
+Optimization,Derivative-Free Optimization
+Optimization,"Evolutionary, Swarm, and Annealing Methods"
+Optimization,Global and Multiobjective Optimization
+Optimization,Linear and Quadratic Programming
+Optimization,Nonlinear Least Squares
+Optimization,Combinatorial and Network Optimization
+Optimization,Nonsmooth Optimization
+Optimization,"Frameworks, Wrappers, and Test Problems"
+Optimization,Other
+Parallel Programming,MPI
+Parallel Programming,Coarray Fortran
+Parallel Programming,"GPU Programming: CUDA, OpenACC, OpenCL, OpenMP Offload"
+Parallel Programming,OpenMP and Shared-Memory Threads
+Parallel Programming,Tasking and Asynchronous Execution
+Parallel Programming,HPC Courses and Multi-Model Examples
+Parallel Programming,"Parallel Applications, Mini-Apps, and Tensor Libraries"
+Parallel Programming,"Parallel I/O, Timing, and Environment Utilities"
+Parallel Programming,Other
+Climate and Weather,Global Atmosphere and Climate Models
+Climate and Weather,Regional and Mesoscale Weather Models
+Climate and Weather,"Large-Eddy Simulation, Clouds, and Microphysics"
+Climate and Weather,Radiation Schemes
+Climate and Weather,Land Surface Models
+Climate and Weather,Model Infrastructure and Coupling
+Climate and Weather,Weather Data Formats and Processing
+Climate and Weather,"Diagnostics, Analysis, and Downscaling"
+Climate and Weather,Machine Learning for Weather and Climate
+Climate and Weather,Fire Danger and Climate Impacts
+Climate and Weather,Educational and Toy Models
+Climate and Weather,"Ocean, Waves, and Storm Surge"
+Climate and Weather,Other
+Computational Chemistry,Molecular Simulation and Monte Carlo
+Computational Chemistry,Chemical Kinetics and Reaction Mechanisms
+Computational Chemistry,"Thermodynamics, Equations of State, and Phase Equilibria"
+Computational Chemistry,Potential Energy Surfaces and Reaction Dynamics
+Computational Chemistry,Molecular Spectroscopy and Spectrometry
+Computational Chemistry,Molecular Structure Tools and Analysis
+Computational Chemistry,Docking and Biomolecular Solvation
+Computational Chemistry,Crystallography and Diffraction
+Computational Chemistry,Electronic Structure Methods
+Computational Chemistry,Atomic Data
+Computational Chemistry,Other
+Numerical Methods,General Numerical Libraries
+Numerical Methods,Classic Libraries and Book Codes
+Numerical Methods,Teaching Codes and Course Exercises
+Numerical Methods,Numerical Differentiation and Finite Differences
+Numerical Methods,"Floating Point, Comparison, and Summation"
+Numerical Methods,"Number Theory, Primes, and Rational Numbers"
+Numerical Methods,"Polynomials, Transforms, and Function Approximation"
+Numerical Methods,"Vectors, Tensors, Fields, and Units"
+Numerical Methods,Interfaces to External Numerical Libraries
+Numerical Methods,Other
+"Graphics, Plotting, and User Interfaces","Interfaces to Gnuplot, Matplotlib, and Other Plotting Programs"
+"Graphics, Plotting, and User Interfaces",Native Plotting Libraries
+"Graphics, Plotting, and User Interfaces","PGPLOT, PLplot, DISLIN, and Legacy Graphics"
+"Graphics, Plotting, and User Interfaces",Graphical User Interfaces
+"Graphics, Plotting, and User Interfaces",Terminal User Interfaces and Colored Text
+"Graphics, Plotting, and User Interfaces","Low-Level Graphics, OpenGL, and Rendering"
+"Graphics, Plotting, and User Interfaces",Images and Color
+"Graphics, Plotting, and User Interfaces","Geometry, CAD, and Visualization Formats"
+"Graphics, Plotting, and User Interfaces",Other
+Containers and Generic Programming,"Linked Lists, Stacks, and Queues"
+Containers and Generic Programming,Hash Tables and Dictionaries
+Containers and Generic Programming,Generic Container Libraries and Templates
+Containers and Generic Programming,Dynamic Arrays and Array Utilities
+Containers and Generic Programming,Data Frames and Tables
+Containers and Generic Programming,"Trees, Heaps, Sets, and Bit Arrays"
+Containers and Generic Programming,"Polymorphism, Smart Pointers, and Type Utilities"
+Containers and Generic Programming,Parameter Lists and Configuration
+Containers and Generic Programming,Other
+Interoperability,C and C++
+Interoperability,Python
+Interoperability,Other Languages and Environments
+Interoperability,Bindings to C Libraries and System Calls
+Interoperability,Data Exchange and Array Formats
+Interoperability,Numeric Types: Unsigned and Low Precision
+Interoperability,Other
+Biology and Medicine,Epidemiology and Infectious Disease
+Biology and Medicine,"Evolution, Ecology, and Population Biology"
+Biology and Medicine,Genetics and Genomics
+Biology and Medicine,Biomolecular Simulation and Structure
+Biology and Medicine,"Physiology, Biomechanics, and Medical Simulation"
+Biology and Medicine,Neuroscience
+Biology and Medicine,Biomedical Imaging and Microscopy
+Biology and Medicine,Other
+Neural Networks and Machine Learning,Neural Network Libraries
+Neural Networks and Machine Learning,"Calling PyTorch, TensorFlow, and Other ML Frameworks"
+Neural Networks and Machine Learning,Large Language Models and Transformers
+Neural Networks and Machine Learning,Classical Machine Learning and Gaussian Processes
+Neural Networks and Machine Learning,Other
+Materials Science,"User Material Subroutines for Abaqus, ANSYS, and LS-DYNA"
+Materials Science,"Plasticity, Damage, and Fracture"
+Materials Science,Atomistic Structure Generation and Prediction
+Materials Science,Electronic and Thermal Properties
+Materials Science,Polymers and Soft Matter
+Materials Science,"Microstructure, Manufacturing, and Surfaces"
+Materials Science,Other
+Fortran Books and Tutorials,Introductory Courses and Tutorials
+Fortran Books and Tutorials,Modern Fortran Features and Object-Oriented Examples
+Fortran Books and Tutorials,Book Code Listings
+Fortran Books and Tutorials,"Build Tools, Debugging, and Workflow"
+Fortran Books and Tutorials,Reference Documentation and Standards
+Fortran Books and Tutorials,Modernizing Legacy Code
+Fortran Books and Tutorials,Other
+Benchmarks and Benchmarking,Cross-Language Performance Comparisons
+Benchmarks and Benchmarking,HPC and Parallel Benchmark Suites
+Benchmarks and Benchmarking,Benchmarking Libraries and Microbenchmarks
+Benchmarks and Benchmarking,Other
+Time Series,"ARIMA, GARCH, and Econometric Models"
+Time Series,"State Space Models, Kalman Filters, and Data Assimilation"
+Time Series,"Spectral Analysis, Filtering, and Wavelets"
+Time Series,"Nonlinear Dynamics, Markov Chains, and Causality"
+Time Series,System Identification and Model Fitting
+Time Series,Other
+Code Tools,Source Conversion and Formatting
+Code Tools,Preprocessors and Symbolic Code Generation
+Code Tools,"FPM Plugins, Build Tools, and Dependencies"
+Code Tools,"Documentation, Code Analysis, and Version Control"
+Code Tools,"Debugging, Logging, and Error Handling"
+Code Tools,Progress Bars and Run Monitoring
+Code Tools,Compilers and Low-Level Tools
+Code Tools,Other
+Partial Differential Equations,Multigrid and Fast Elliptic Solvers
+Partial Differential Equations,Hyperbolic Conservation Laws and Riemann Solvers
+Partial Differential Equations,Spectral and High-Order Methods
+Partial Differential Equations,Integral Equation and Boundary Element Methods
+Partial Differential Equations,PDE Frameworks and General Solvers
+Partial Differential Equations,Teaching Codes
+Partial Differential Equations,Other
+Particle Physics,Event Generators and Detector Simulation
+Particle Physics,"QCD, Parton Distributions, and Cross Sections"
+Particle Physics,Beyond the Standard Model and Dark Matter
+Particle Physics,Accelerator and Beam Physics
+Particle Physics,Other
+Interpolation,One-Dimensional Splines and Piecewise Polynomials
+Interpolation,Multidimensional Gridded Interpolation
+Interpolation,Scattered Data and Mesh Interpolation
+Interpolation,Spherical Interpolation and Remapping
+Interpolation,"Mean-Preserving, Monotone, and Non-Oscillatory Interpolation"
+Interpolation,Lagrange and Polynomial Interpolation
+Interpolation,Other
+Ordinary Differential Equations,Runge-Kutta Methods
+Ordinary Differential Equations,"Multistep and Stiff Solvers (ODEPACK, VODE, CVODE)"
+Ordinary Differential Equations,Differential-Algebraic Equations
+Ordinary Differential Equations,"Delay, Boundary Value, and Continuation Problems"
+Ordinary Differential Equations,Object-Oriented ODE Frameworks
+Ordinary Differential Equations,Other
+Strings,General String Libraries
+Strings,Number-String Conversion
+Strings,Unicode and Character Handling
+Strings,"Parsing, Tokenizing, and Regular Expressions"
+Strings,Other
+Plasma Physics,"Gyrokinetics, Turbulence, and Transport"
+Plasma Physics,"Particle-in-Cell, Kinetic, and Orbit Codes"
+Plasma Physics,"Equilibrium, MHD, and Stellarator Design"
+Plasma Physics,"Waves, Heating, and Dispersion Relations"
+Plasma Physics,Edge Plasma and Plasma Chemistry
+Plasma Physics,Other
+Finite Elements,General-Purpose and Structural FEA Programs
+Finite Elements,FEM Frameworks and Libraries
+Finite Elements,"Shape Functions, Quadrature, Partitioning, and Tensors"
+Finite Elements,"Specialized Methods (XFEM, Enriched, Boundary Element Coupling)"
+Finite Elements,Other
+Engineering,Wind Energy
+Engineering,Electrical and Power Systems
+Engineering,"Structures, Materials, and Mechanisms"
+Engineering,"Electromagnetics, Radar, and Propagation"
+Engineering,Fluids and Thermal Systems
+Engineering,Other
+Molecular Dynamics,General-Purpose MD Packages
+Molecular Dynamics,"Ab Initio, Path Integral, and Nonadiabatic MD"
+Molecular Dynamics,Force Fields and Potential Energy Surfaces
+Molecular Dynamics,System Building and Analysis Tools
+Molecular Dynamics,Specialized and Teaching Simulations
+Molecular Dynamics,Other
