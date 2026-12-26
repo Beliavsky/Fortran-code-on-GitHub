@@ -196,7 +196,7 @@
 
 [sci-format-io](https://github.com/aminilia/sci-format-io): scientific I/O converters that read NetCDF-4 datasets and write Zarr v3 (zarr_format: 3) and WMO GRIB2 (Edition 2) files directly from scratch — paired with an automated read/write/storage efficiency benchmark and cross-language verification & validation suite (verified against zarr-python v3 and ECMWF ecCodes), by Amin Ilia
 
-[SDF_FORTRAN](https://github.com/Warwick-Plasma/SDF_FORTRAN): library for accessing files in the SDF (self-descibing file) format, by Keith Bennett et al.
+[SDF_FORTRAN](https://github.com/Warwick-Plasma/SDF_FORTRAN): library for accessing files in the SDF (self-describing file) format, by Keith Bennett et al.
 
 [stl-fortran](https://github.com/jacobwilliams/stl-fortran): Fortran STL (stereolithography) File I/O, by Jacob Williams
 

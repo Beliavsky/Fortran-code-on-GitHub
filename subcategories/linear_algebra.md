@@ -119,7 +119,7 @@
 
 ### Iterative Solvers, Preconditioners, and Sparse Eigensolvers
 
-[aldaas2021robust](https://github.com/prj-/aldaas2021robust): code asssociated with paper by Al Daas, Hussam and Jolivet, Pierre and Scott, Jennifer A., "A Robust Algebraic Domain Decomposition Preconditioner for Sparse Normal Equations", 2021, SIAM Journal on Scientific Computing
+[aldaas2021robust](https://github.com/prj-/aldaas2021robust): code associated with paper by Al Daas, Hussam and Jolivet, Pierre and Scott, Jennifer A., "A Robust Algebraic Domain Decomposition Preconditioner for Sparse Normal Equations", 2021, SIAM Journal on Scientific Computing
 
 [amg4psblas](https://github.com/sfilippone/amg4psblas): Algebraic Multigrid Package based on PSBLAS (Parallel Sparse BLAS version 3.7), for the iterative solution of large and sparse linear systems, by sfilippone et al.
 
@@ -155,7 +155,7 @@
 
 [Sparse Iterative parallel linear solver](https://github.com/tueboesen/Sparse-iterative-parallel-linear-solver): developed in Fortran/OpenMP by Tue Bosen, and designed with focus on speed especially in parallel. The code uses a block-splitting of the linear system without any overlap. It is intended to be used on matrices which have already been reordered using a reverse Cuthill-Mckee reordering.
 
-[transpose-free Quasi Minimal Resdiual library for GPUs (tfQMRgpu)](https://github.com/real-space/tfQMRgpu): solves linear equations for several right hand sides (RHSs) at a time using *vectorization* over CUDA threads, for block sparse matrices in BSR format, by Paul Baumeister et al. Written in CUDA C and callable from Fortran.
+[transpose-free Quasi Minimal Residual library for GPUs (tfQMRgpu)](https://github.com/real-space/tfQMRgpu): solves linear equations for several right hand sides (RHSs) at a time using *vectorization* over CUDA threads, for block sparse matrices in BSR format, by Paul Baumeister et al. Written in CUDA C and callable from Fortran.
 
 
 ### Parallel and Distributed Linear Algebra
@@ -226,7 +226,7 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [expokit](https://github.com/rasmusgo/expokit): matrix exponential package
 
-[Matrix Equations PACKage (MEPACK)](https://github.com/mpimd-csc/mepack): library for the solution of dense Sylvester-like matrix equations, by Martin Köhler. Martin Köhler
+[Matrix Equations PACKage (MEPACK)](https://github.com/mpimd-csc/mepack): library for the solution of dense Sylvester-like matrix equations, by Martin Köhler.
 
 [Minimum Split Checkerboard Decomposition (MSCBDECOMP)](https://github.com/CaptainSifff/mscbdecomp): obtain sparse representations of the matrix exponential, by CaptainSifffl. Reference: Minimal Split Checkerboard Method for Exponentiating Sparse Matrices and Its Applications in Quantum Statistical Mechanics, by Che-Rung Lee, SIAM J. Sci. Comput. 35-2 (2013), pp. C143-C171, https://doi.org/10.1137/110838716
 
@@ -261,7 +261,7 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [moa-fortran](https://github.com/wyphan/moa-fortran): Mathematics of Arrays library for modern Fortran, by Wileam Y. Phan
 
-[Visual-Fortran-Solvers](https://github.com/Niceno/Visual-Fortran-Solvers): linear equation solvers, including preconditioned conjugagate gradient, by Bojan Niceno, adapted from [Numerical Analysis: Mathematics of Scientific Computing](https://web.ma.utexas.edu/CNA/NA3/), by David Kincaid & Ward Cheney, using OpenACC to access GPUs
+[Visual-Fortran-Solvers](https://github.com/Niceno/Visual-Fortran-Solvers): linear equation solvers, including preconditioned conjugate gradient, by Bojan Niceno, adapted from [Numerical Analysis: Mathematics of Scientific Computing](https://web.ma.utexas.edu/CNA/NA3/), by David Kincaid & Ward Cheney, using OpenACC to access GPUs
 
 
 ### Factorization Updates and Structured Matrices

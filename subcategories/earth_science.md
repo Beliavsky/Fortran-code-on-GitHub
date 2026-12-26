@@ -53,7 +53,7 @@
 [Open-source Seismic Wave Propagation Code (OpenSWPC)](https://github.com/tktmyd/OpenSWPC): simulates seismic wave propagation by solving equations of motion with constitutive equations of elastic/viscoelastic medium by finite difference method (FDM) under message passing interface (MPI) environment in 3D and 2D (P-SV or SH) media, by Takuto Maeda.
 This package also provides a set of tools for visualizing/converting simulation output.
 
-[PyRaysum](https://github.com/paudetseis/PyRaysum):g enerates sets of ray-theoretical seismograms for an incident plane wave (teleseismic approximation) for models consisting of a stack of layers with planar but nonparallel (dipping) interfaces, allowing the possibility of anisotropy in the layers. Incident P and S waves are supported.
+[PyRaysum](https://github.com/paudetseis/PyRaysum): generates sets of ray-theoretical seismograms for an incident plane wave (teleseismic approximation) for models consisting of a stack of layers with planar but nonparallel (dipping) interfaces, allowing the possibility of anisotropy in the layers. Incident P and S waves are supported.
 PyRaysum is a Python wrapper around the Fortran software Raysum, originally developed by Andrew Frederiksen.
 
 [QSSP](https://github.com/nicklinyi/qssp): complete synthetic seismograms for a spherical earth -- an all-in-one code for body waves, surface waves, free oscillations, tsunami for uniform ocean, infrasound waves for a standard atmosphere and static deformation, by Rongjiang Wang, modified by nicklinyi
@@ -141,7 +141,7 @@ Environmental Modelling & Software (2022)
 
 [DSM Kernel Suite](https://github.com/IPGP/DSM-Kernel): calculates 3D finite frequency Fréchet sensitivity kernels (or 3D waveform partial derivatives) for 1D reference Earth models using Direct Solution Method, by Nobuaki Fuji et al. It consists of forward and back propagated strain Green's function calculation in a 2D plane, cross correlations of forward and back propagated wavefields to obtain sensitivity kernels.
 
-[flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
+[flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, by Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
 
 [FMTT_Parallel](https://github.com/nqdu/FMTT_Parallel): parallel version of [FMTT](http://www.iearth.org.au/codes/FMTT): Fast Marching Teleseismic Tomography, from nqdu
 
@@ -401,7 +401,7 @@ Andrea Amicarelli et al. Applications: subcatchment flash floods and fast landsl
 
 ### Marine and Aquatic Biogeochemistry
 
-[Aquatic EcoDnamics (AED) Suite](https://github.com/AquaticEcoDynamics/libaed-water): collection of community-driven libraries of modules and algorithms for simulation of "aquatic ecodynamics" - water quality, aquatic biogeochemsitry, biotic habitat and aquatic ecosystem dynamics. Liaed-water is the core library of water biochemistry modules, libaed-bentic is a collection of benthic layer modules, and libaed-demo is a set of examples for developing modules.
+[Aquatic EcoDynamics (AED) Suite](https://github.com/AquaticEcoDynamics/libaed-water): collection of community-driven libraries of modules and algorithms for simulation of "aquatic ecodynamics" - water quality, aquatic biogeochemsitry, biotic habitat and aquatic ecosystem dynamics. Liaed-water is the core library of water biochemistry modules, libaed-bentic is a collection of benthic layer modules, and libaed-demo is a set of examples for developing modules.
 
 [Coastal Generalized Ecosystem Model (CGEM)](https://github.com/USEPA/CGEM): biogeochemical model designed to address eutrophication, dissolved oxygen, and acidification dynamics in coastal and freshwater ecosystems, by Cody Simmons and Wilson Melendez. It simulates biogeochemical processes regulating carbon, oxygen, nutrients, phytoplankton, and zooplankton, and includes numerous model formulations and variable phytoplankton functional types that can be modified based on site specific model requirements.
 
@@ -622,9 +622,9 @@ and Cameron Bracken
 
 [illumina](https://github.com/aubema/illumina): Monte Carlo based radiative transfer model aimed to simulate the artificial light at night propagation into the environment, by Alexandre Simoneau et al. The model typically uses satellite data and locally acquired data as inputs.
 
-[Line-By-Line Radiative Transfer Model(LBLRTM)](https://github.com/AER-RC/LBLRTM): accurate and efficient line-by-line radiative transfer model derived from the Fast Atmospheric Signature Code (FASCODE), from AER-RC. LBLRTM has been, and continues to be, extensively validated against atmospheric radiance spectra from the ultraviolet to the sub-millimeter.
+[Line-By-Line Radiative Transfer Model (LBLRTM)](https://github.com/AER-RC/LBLRTM): accurate and efficient line-by-line radiative transfer model derived from the Fast Atmospheric Signature Code (FASCODE), from AER-RC. LBLRTM has been, and continues to be, extensively validated against atmospheric radiance spectra from the ultraviolet to the sub-millimeter.
 
-[Ocean Successive Orders with Atmosphere - Advanced (RadiativeTransferCode-OSOAA)](https://github.com/CNES/RadiativeTransferCode-OSOAA): accurate computation of the radiative tranfer into the Ocean-Atmosphere system including polarisation, coupling terms, and the agitated surface, from CNES. Also [Successive Orders of Scattering method coupled with the gaseous ABSorptions (SOS-ABS)](https://github.com/CNES/RadiativeTransferCode-SOS).
+[Ocean Successive Orders with Atmosphere - Advanced (RadiativeTransferCode-OSOAA)](https://github.com/CNES/RadiativeTransferCode-OSOAA): accurate computation of the radiative transfer into the Ocean-Atmosphere system including polarisation, coupling terms, and the agitated surface, from CNES. Also [Successive Orders of Scattering method coupled with the gaseous ABSorptions (SOS-ABS)](https://github.com/CNES/RadiativeTransferCode-SOS).
 
 [ocotillo](https://github.com/cookhe/ocotillo): spectrally resolved post-processing radiative transfer code, by Wladimir Lyra and Harrison E. Cook
 
@@ -757,7 +757,7 @@ diffusive or non-diffusive, that appear in modeling planetary radiation belts, b
 
 [MAIZSIM](https://github.com/USDA-ARS-ACSL/MAIZSIM): mechanistic model of maize growth, development and yield, written in C++ (crop) and Fortran (soil), from the U.S. Department of Agriculture Adaptive Cropping Systems Laboratory. The model is interfaced with [2DSOIL](https://data.nal.usda.gov/dataset/2dsoil-version-03), a two dimensional simulator of soil water and heat movement, and solute transport. Also [SPUDSIM](https://github.com/USDA-ARS-ACSL/SPUDSIM) for potatoes, [2DGLYCIM](https://github.com/USDA-ARS-ACSL/2DGLYCIM) for soybeans, [WheatSim](https://github.com/USDA-ARS-ACSL/WheatSim) for wheat, [RICESIM-ORYZA](https://github.com/USDA-ARS-ACSL/RICESIM-ORYZA) for rice, [GOSSYM-2DSOIL](https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL) for cotton, and [2DLEAF](https://github.com/USDA-ARS-ACSL/2DLEAF) to simulate gas transport and photosynthesis inside a leaf.
 
-[makesoil](https://github.com/ARVE-Research/makesoil): usse [SoilGrids](https://soilgrids.org/) data and pedotransfer functions to create soil properties maps, from ARVE Research. An associated paper is [Modeling soil hydraulic properties for a wide range of soil conditions](https://www.sciencedirect.com/science/article/abs/pii/S0304380008003505), by Vincent Balland et al., <i>Ecological Modelling</i> (2008).
+[makesoil](https://github.com/ARVE-Research/makesoil): uses [SoilGrids](https://soilgrids.org/) data and pedotransfer functions to create soil properties maps, from ARVE Research. An associated paper is [Modeling soil hydraulic properties for a wide range of soil conditions](https://www.sciencedirect.com/science/article/abs/pii/S0304380008003505), by Vincent Balland et al., <i>Ecological Modelling</i> (2008).
 
 [MANDIFORE_modeling](https://github.com/MortonArb-ForestEcology/MANDIFORE_modeling): Forestry x climate scenarios for NSF-funded MANDIFORE project, by Christy Rollinson and Lucien Fitzpatrick
 
@@ -826,7 +826,7 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 ### Data Assimilation, Interpolation, and Geostatistics
 
-[3D Magnetic Gradient Tensor Modeling at High Susceptibility (3D-MGTM-HS)](https://github.com/Yonfou/3D-MGTM-HS): code associated with the paper [A FORTRAN Program to Model Magnetic Gradient Tensor at High Susceptibility Using Contraction Integral Equation Method](https://www.mdpi.com/2075-163X/11/10/1129), by Longwei Chen and Fang Ouyang, Minerals (2011)
+[3D Magnetic Gradient Tensor Modeling at High Susceptibility (3D-MGTM-HS)](https://github.com/Yonfou/3D-MGTM-HS): code associated with the paper [A FORTRAN Program to Model Magnetic Gradient Tensor at High Susceptibility Using Contraction Integral Equation Method](https://www.mdpi.com/2075-163X/11/10/1129), by Longwei Chen and Fang Ouyang, Minerals (2021)
 
 [Data Interpolating Empirical Orthogonal Functions (DINEOF)](https://github.com/aida-alvera/DINEOF): EOF-based method to fill in missing data from geophysical fields, such as clouds in sea surface temperature. For more information on how DINEOF works, please refer to Alvera-Azcarate et al (2005) and Beckers and Rixen (2003).
 

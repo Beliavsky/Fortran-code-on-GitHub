@@ -151,7 +151,7 @@ ACM Trans. Math. Softw. (2023).
 [arithmetic_geometric_mean_fortran](https://github.com/DSCF-1224/arithmetic_geometric_mean_fortran): library for computing the arithmetic-geometric mean (AGM) of two non-negative floating-point numbers, by DSCF-1224. There are two interfaces:
 fast lightweight functions that return only the final AGM value, and type-bound methods with iteration history storage for convergence analysis.
 
-[chebpak](https://github.com/saridut/chebpak): routines for Chebyshev polynomials, derivatve matrices, and interpolation, by Sarit Dutta
+[chebpak](https://github.com/saridut/chebpak): routines for Chebyshev polynomials, derivative matrices, and interpolation, by Sarit Dutta
 
 [ectrans](https://github.com/ecmwf-ifs/ectrans): global spherical harmonics transforms library, extracted from the [IFS](https://www.ecmwf.int/en/forecasts/documentation-and-support/changes-ecmwf-model), by Sam Hatfield et al. It contains both CPU and GPU (Nvidia) code-paths.
 

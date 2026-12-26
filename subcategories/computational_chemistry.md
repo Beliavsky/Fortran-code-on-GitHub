@@ -194,7 +194,7 @@ to be used in the Fermi-Löwdin orbital self-interaction correction (FLO-SIC) me
 
 [ciaaw](https://github.com/MilanSkocic/ciaaw): library providing the standard and abridged atomic weights, the isotopic abundance and the isotopes' standard atomic weights, by Milan Skocic. It also provides a API for the C language.
 
-[Flexible Atomic Code (fac)](https://github.com/flexible-atomic-code/fac): software packge for the calculation of various atomic processes, by Ming Feng Gu
+[Flexible Atomic Code (fac)](https://github.com/flexible-atomic-code/fac): software package for the calculation of various atomic processes, by Ming Feng Gu
 
 
 ### Other

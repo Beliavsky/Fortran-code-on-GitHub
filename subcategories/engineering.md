@@ -37,7 +37,7 @@
 
 [BsaLib](https://github.com/miEsMar/BsaLib): library for the Bispectral Stochastic Analysis of structures under non-Gaussian stationary random actions. An associated paper is [Non-Gaussian buffeting analysis of large structures by means of a Proper Orthogonal Decomposition](https://www.sciencedirect.com/science/article/abs/pii/S0167610523002799), by M. Esposito Marzino and V. Denoël, Journal of Wind Engineering and Industrial Aerodynamics (2023).
 
-[CCFatiguePlatform](https://github.com/EPFL-ENAC/CCFatiguePlatform): web application to faciltate manipulation and harmonized storage of composite materials testing datasets, from EPFL-ENAC
+[CCFatiguePlatform](https://github.com/EPFL-ENAC/CCFatiguePlatform): web application to facilitate manipulation and harmonized storage of composite materials testing datasets, from EPFL-ENAC
 
 [CONTACT](https://github.com/eve70a/CONTACT): advanced simulation program for the study of three-dimensional frictional contact problems, such as occur between wheel and rail, in roller bearings and in offset printing devices, by Edwin Vollebregt
 

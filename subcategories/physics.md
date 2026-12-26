@@ -116,7 +116,7 @@
 
 [ShengBTE](https://github.com/wxmwy/ShengBTE): solver for the Boltzmann transport equation for phonons, by Wu Li et al.
 
-[SIMulated PHONon topologY (simphony)](https://github.com/fballestermacia/simphony): adapts the Wannier orbital formalism to the calculation of topological propperties of phonon systems, with emphasis on polar materials, i.e., in the case of Longitudinal Optical-Transverse Optical (LO-TO) splitting, by Francesc Ballester
+[SIMulated PHONon topologY (simphony)](https://github.com/fballestermacia/simphony): adapts the Wannier orbital formalism to the calculation of topological properties of phonon systems, with emphasis on polar materials, i.e., in the case of Longitudinal Optical-Transverse Optical (LO-TO) splitting, by Francesc Ballester
 
 [Temperature Dependent Effective Potentials (TDEP)](https://github.com/tdep-developers/tdep): tools to build accurate model Hamiltonians for finite temperature lattice dynamics from first principles, associated with a [paper](https://joss.theoj.org/papers/10.21105/joss.06150) by Florian Knoop et al. in the Journal of Open Source Software
 

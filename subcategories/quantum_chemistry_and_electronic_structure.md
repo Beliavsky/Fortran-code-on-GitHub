@@ -280,7 +280,7 @@
 
 [bzint](https://github.com/tiberlab/bzint): simple library for the analytic evaluation of integrals of the delta and Heavyside functions in a simplicial tesselation of the Brillouin zone, by Matthias Auf der Maur. An associated paper is "Analytic quadratic integration over the two dimensional Brillouin zone", by G. Wiesenekker et al., <i>J. Phys. C: Solid State Phys.</i> (1988).
 
-[Phonnier](https://github.com/fballestermacia/phonnier): adapts the Wannier Orbital formalism to the calculation of topological propperties of Phonon systems, with emphasis on polar materials, i.e., in the case of LO-TO splitting, by Francesc Ballester
+[Phonnier](https://github.com/fballestermacia/phonnier): adapts the Wannier Orbital formalism to the calculation of topological properties of Phonon systems, with emphasis on polar materials, i.e., in the case of LO-TO splitting, by Francesc Ballester
 
 [wannier90](https://github.com/wannier-developers/wannier90): Maximally-Localised Generalised Wannier Functions Code
 

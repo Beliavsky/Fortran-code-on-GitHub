@@ -127,7 +127,7 @@ Metropolis-Hastings algorithm, Differential Evolution, Particle Swarm Optimizati
 
 ### Global and Multiobjective Optimization
 
-[Fortran-Grid-Search](https://github.com/JonBMay/Fortran-Grid-Search): simple serial grid search algorithm, by simple serial grid search algorithm
+[Fortran-Grid-Search](https://github.com/JonBMay/Fortran-Grid-Search): simple serial grid search algorithm, by JonBMay
 
 [hyperBOB](https://github.com/maxEntropyProd/hyperBOB): Optimization using MPI parallel Latin hypercube sampling and BOBYQA, by maxEntropyProd
 

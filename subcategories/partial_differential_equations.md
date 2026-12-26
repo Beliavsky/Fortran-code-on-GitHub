@@ -15,7 +15,7 @@
 
 [fishpack](https://github.com/jlokimlin/fishpack): collection of Fortran programs and subroutines that solve 2nd- and 4th-order finite difference approximations to separable elliptic Partial Differential Equations (PDEs), by jlokimlin and t-bltg
 
-[N-Dimensional Solver Multrigrid (NDSM)](https://github.com/sag2021/ndsm): computes the potential (current-free) magnetic field on a rectilinear mesh in a Cartesian box, given the normal component of the magnetic field on each boundary face. An associated paper is [Relative Magnetic Helicity Based on a Periodic Potential Field](https://iopscience.iop.org/article/10.3847/1538-4357/ab8810), by Kai E. Yang et al., Astophysical Journal (2020).
+[N-Dimensional Solver Multigrid (NDSM)](https://github.com/sag2021/ndsm): computes the potential (current-free) magnetic field on a rectilinear mesh in a Cartesian box, given the normal component of the magnetic field on each boundary face. An associated paper is [Relative Magnetic Helicity Based on a Periodic Potential Field](https://iopscience.iop.org/article/10.3847/1538-4357/ab8810), by Kai E. Yang et al., Astophysical Journal (2020).
 
 [Octree-mg](https://github.com/jannisteunissen/octree-mg): implements parallel geometric multigrid methods on quadtree/octree grids, which can be used to solve elliptic PDEs such as Poissons's equation. Associated paper: [A geometric multigrid library for quadtree/octree AMR grids coupled to MPI-AMRVAC](https://www.sciencedirect.com/science/article/abs/pii/S001046551930253X), by J. Teunissen and R. Keppens, Computer Physics Communications (2019).
 

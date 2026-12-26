@@ -1,17 +1,10 @@
 Things to fix in README.md, found while assigning subcategories
 ================================================================
-(Line numbers refer to README.md as of 2026-12-25. Run `python subcategories.py check`
+(Line numbers refer to README.md as of 2026-12-25 and may have shifted. Run `python subcategories.py check`
 after editing; it reports README duplicates and CSV problems.)
 
 DUPLICATE ENTRIES
 -----------------
-[x] pyAVL (joanibal/pyAVL): listed in Computational Fluid Dynamics (line 1504) and
-    Engineering (line 2451). Keep the CFD entry (next to XFOIL, CMPLXFOIL, PROFOIL),
-    but move over the better Engineering description, then delete the Engineering entry.
-[x] fortran-numeric (degawa/fortran-numeric): listed twice in Numerical Methods
-    (lines 4225 and 4231). Keep line 4225.
-[x] Fortran_UnitTest (zhenkunl/Fortran_UnitTest): listed twice in Unit Testing
-    (lines 6166 and 6168). Keep line 6168.
 [ ] OAK in Earth Science: gher-uliege/oak and gher-ulg/OAK look like the same project
     at an old and a new address. Check both links and keep one.
 [ ] swiftest in Astronomy: carlislewishard/swiftest and MintonGroup/swiftest. Check
@@ -114,32 +107,12 @@ Engineering
     transport -> Reactor Physics
 [ ] DMPACK (dabamos): geodetic deformation monitoring -> Earth Science?
 
-TYPOS AND TEXT FIXES
---------------------
-[ ] line 3120: the entry title is "Nathan Ouedraogo" (the author); it should be the
-    project name, NdTreeFortran
-[ ] line 2180: PyRaysum "):g enerates" -> "): generates"
-[ ] line 2024: makesoil "usse" -> "uses"
-[ ] line 1670: "Aquatic EcoDnamics" -> "Aquatic EcoDynamics"
-[ ] line 2000: "Model(LBLRTM)" -> "Model (LBLRTM)"
-[ ] line 1847: flexwin "for seismologists, Alessia Maggi" -> "for seismologists, by Alessia Maggi"
-[ ] line 1643: 3D-MGTM-HS paper is in Minerals 11(10) 1129, which is 2021, not 2011
-[ ] line 3543: aldaas2021robust "asssociated" -> "associated"
-[ ] line 3684: MEPACK description ends with the author's name repeated: "by Martin Köhler. Martin Köhler"
-[ ] line 3770: tfQMRgpu "Resdiual" -> "Residual"
-[ ] line 3778: Visual-Fortran-Solvers "conjugagate" -> "conjugate"
-[ ] line 4425: Fortran-Grid-Search "by simple serial grid search algorithm" should name the
-    author (JonBMay; likely Jon B. May)
-[ ] line 996: fac "software packge" -> "software package"
-[ ] line 2705: SDF_FORTRAN "self-descibing" -> "self-describing"
-[ ] line 4135: chebpak "derivatve" -> "derivative"
-[ ] line 4786: NDSM "Solver Multrigrid" -> "Solver Multigrid"
-[ ] line 412: Turbospectrum_NLTE "equilibirum" -> "equilibrium"
-[ ] line 669: CAPE "instabilily" -> "instability"
-[ ] line 2097: OSOAA "radiative tranfer" -> "radiative transfer"
-[ ] lines 5219 and 5489: simphony and Phonnier "propperties" -> "properties"
-[ ] line 2415: CCFatiguePlatform "faciltate" -> "facilitate"
-[ ] Table of contents at top: a few items are out of alphabetical order (Automatic
-    Differentiation before Astronomy; Quantum Chemistry placed after Root Finding),
-    and it says "Graphics, Plotting and User Interfaces" while the heading has a
-    comma before "and"
+TABLE OF CONTENTS AND SECTION ORDER
+-----------------------------------
+[ ] Neither the table of contents nor the order of the ## sections is fully alphabetical,
+    and the two orders differ from each other. Out of order: Automatic Differentiation
+    before Astronomy; General Purpose after Graphics in the TOC; Molecular Dynamics before
+    Mesh Generation in the TOC; Numerical Integration after Numerical Methods; Optimization
+    after Ordinary Differential Equations; Physics after Plasma Physics in the body; Quantum
+    Chemistry after Root Finding in the TOC. Computational Fluid Dynamics comes before
+    Containers in the TOC but after it in the body.

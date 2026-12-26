@@ -226,7 +226,7 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [M_sets](https://github.com/urbanjost/M_sets): basic set functions reminiscent of those in Matlab: `union`, `unique`, `intersect`, `setdiff`, `ismember`, `setxor`, by urbanjost
 
-[Nathan Ouedraogo](https://github.com/noshou/NdTreeFortran): thread-safe N-dimensional tree library, by Nathan Ouedraogo. It provides two concrete tree types, a balanced kd-tree and a balanced ball-tree, both with radius nearest-neighbour search, id-based lookup, physical node removal, and DBSCAN clustering.
+[NdTreeFortran](https://github.com/noshou/NdTreeFortran): thread-safe N-dimensional tree library, by Nathan Ouedraogo. It provides two concrete tree types, a balanced kd-tree and a balanced ball-tree, both with radius nearest-neighbour search, id-based lookup, physical node removal, and DBSCAN clustering.
 
 [orbs](https://github.com/degawa/orbs): wrapper that allows arithmetic operations for [stdlib_bitsets](https://stdlib.fortran-lang.org/page/specs/stdlib_bitsets.html), by Tomohiro Degawa. It expands the range of information conveyed by bitsets by providing several operators, including logical, shift, and arithmetic operators on the bitset.
 

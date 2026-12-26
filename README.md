@@ -23,7 +23,7 @@
 * [Finite Elements](#finite-elements)
 * [Fortran Books and Tutorials](#fortran-books-and-tutorials)
 * [Games and Puzzles](#games-and-puzzles)
-* [Graphics, Plotting and User Interfaces](#graphics-plotting-and-user-interfaces)
+* [Graphics, Plotting, and User Interfaces](#graphics-plotting-and-user-interfaces)
 * [General Purpose](#general-purpose)
 * [Interoperability](#interoperability)
 * [Interpolation](#interpolation)
@@ -47,10 +47,10 @@
 * [Reactor Physics](#reactor-physics)
 * [Regular Expressions](#regular-expressions)
 * [Root Finding](#root-finding)
-* [Quantum Chemistry and Electronic Structure](#Quantum-Chemistry-and-Electronic-Structure)
+* [Quantum Chemistry and Electronic Structure](#quantum-chemistry-and-electronic-structure)
 * [Sorting](#sorting)
 * [Special Functions](#special-functions)
-* [Statistics](#Statistics)
+* [Statistics](#statistics)
 * [Strings](#strings)
 * [Time Series](#time-series)
 * [Unclassified](#unclassified)
@@ -409,7 +409,7 @@ M. Fenucci and B. Novaković, <i>Serbian Astronomical Journal</i> (2022)
 
 [TRIPTYCH](https://github.com/pau-amaro-seoane/triptych): simulates the collision of two stars, including the orbital trajectories, merger, and evolution of the merger product, by Pau Amaro Seoane and James C. Lombardi Jr. The code therefore joins three branches of stellar astrophysics: dynamics, hydrodynamics and evolution.
 
-[Turbospectrum_NLTE](https://github.com/bertrandplez/Turbospectrum_NLTE): synthetic stellar spectra calculator in local/non-local thermodynamic equilibirum (LTE/NLTE), by Bertrand Plez et al.
+[Turbospectrum_NLTE](https://github.com/bertrandplez/Turbospectrum_NLTE): synthetic stellar spectra calculator in local/non-local thermodynamic equilibrium (LTE/NLTE), by Bertrand Plez et al.
 
 [tycho](https://github.com/aerhianna/tycho): hydrodynamics/evolution code and suite of analysis programs. An associated paper is [TYCHO: Stellar evolution code](2013), by D. Arnett
 
@@ -666,7 +666,7 @@ StormSurgeLive, provides software infrastructure for automating ADCIRC for real 
 
 [bin-microphysics-model](https://github.com/UoM-maul1609/bin-microphysics-model): bin-microphysics cloud model used in research and teaching, by Paul J. Connolly, who has other projects for cloud physics
 
-[CAPE](https://github.com/KlemensBarfus/CAPE): calculates Convectively Available Potential Energy (CAPE), which describes the instabilily of the atmosphere and provides an approximation of updraft strength within a thunderstorm, by Klemens Barfus
+[CAPE](https://github.com/KlemensBarfus/CAPE): calculates Convectively Available Potential Energy (CAPE), which describes the instability of the atmosphere and provides an approximation of updraft strength within a thunderstorm, by Klemens Barfus
 
 [C_ClWxSim](https://github.com/RosesHaveThorns/C_ClWxSim): very simplistic weather and climate simulator for worldbuilding, from RosesHaveThorns
 
@@ -993,7 +993,7 @@ simulating and forecasting meteorological phenomena.
 
 [fcc_tools](https://github.com/jcerezochem/fcc_tools): tools by Javier Cerezo to facilitate input generation and analysis of [FCclasses](http://www.iccom.cnr.it/en/fcclasses/), a code that computes vibronic spectra and nonradiative rates based on the harmonic approximation
 
-[Flexible Atomic Code (fac)](https://github.com/flexible-atomic-code/fac): software packge for the calculation of various atomic processes, by Ming Feng Gu
+[Flexible Atomic Code (fac)](https://github.com/flexible-atomic-code/fac): software package for the calculation of various atomic processes, by Ming Feng Gu
 
 [fenvelopes](https://github.com/ipqa-research/fenvelopes): calculate phases boundaries of multicomponent systems using Equations of State, currently supporting PT envelopes and PX envelopes with partial three-phase-behaviour, by Federico E. Benelli
 
@@ -1640,7 +1640,7 @@ memory-safe design using value types instead of pointers.
 
 [2DGeoHF](https://github.com/MRLintern/2DGeoHF): object-oriented multithreaded (via the OpenMP API) solver for 2D heat diffusion through different geological materials (rock types), by Matthew Lintern-Monro
 
-[3D Magnetic Gradient Tensor Modeling at High Susceptibility (3D-MGTM-HS)](https://github.com/Yonfou/3D-MGTM-HS): code associated with the paper [A FORTRAN Program to Model Magnetic Gradient Tensor at High Susceptibility Using Contraction Integral Equation Method](https://www.mdpi.com/2075-163X/11/10/1129), by Longwei Chen and Fang Ouyang, Minerals (2011)
+[3D Magnetic Gradient Tensor Modeling at High Susceptibility (3D-MGTM-HS)](https://github.com/Yonfou/3D-MGTM-HS): code associated with the paper [A FORTRAN Program to Model Magnetic Gradient Tensor at High Susceptibility Using Contraction Integral Equation Method](https://www.mdpi.com/2075-163X/11/10/1129), by Longwei Chen and Fang Ouyang, Minerals (2021)
 
 [3dVarBio](https://github.com/inogs/3dVarBio): variational method for data assimilation, associated with the paper [Parallel implementation of a data assimilation scheme for operational oceanography: The case of the MedBFM model system](https://www.sciencedirect.com/science/article/pii/S0098300418302334), by A. Teruzzi et al., <i>Computers & Geosciences</i> (2019)
 
@@ -1667,7 +1667,7 @@ Environmental Modelling & Software (2022)
 
 [Anura3D_OpenSource](https://github.com/Anura3D/Anura3D_OpenSource): numerical modelling of large deformations and soil–water–structure interaction using the material point method (MPM)
 
-[Aquatic EcoDnamics (AED) Suite](https://github.com/AquaticEcoDynamics/libaed-water): collection of community-driven libraries of modules and algorithms for simulation of "aquatic ecodynamics" - water quality, aquatic biogeochemsitry, biotic habitat and aquatic ecosystem dynamics. Liaed-water is the core library of water biochemistry modules, libaed-bentic is a collection of benthic layer modules, and libaed-demo is a set of examples for developing modules.
+[Aquatic EcoDynamics (AED) Suite](https://github.com/AquaticEcoDynamics/libaed-water): collection of community-driven libraries of modules and algorithms for simulation of "aquatic ecodynamics" - water quality, aquatic biogeochemsitry, biotic habitat and aquatic ecosystem dynamics. Liaed-water is the core library of water biochemistry modules, libaed-bentic is a collection of benthic layer modules, and libaed-demo is a set of examples for developing modules.
 
 [Aquatic Optics Monte Carlo Model (AOMC)](https://github.com/mgimond/aomc): simulates the propagation of light in an optically shallow, vertically heterogeneous aquatic medium, by Manny Gimond
 
@@ -1844,7 +1844,7 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [Flexible Snow Model (FSM2)](https://github.com/RichardEssery/FSM2): multi-physics energy balance model of snow accumulation and melt, extending the Factorial Snow Model with additional physics, driving and output options. An associated preprint is [A Flexible Snow Model (FSM 2.1.0) including a forest canopy](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-2546/), by Richard Essery et al., <i>EGUsphere</i> (2024).
 
-[flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
+[flexwin](https://github.com/geodynamics/flexwin): automates the time-window selection problem for seismologists, by Alessia Maggi. It operates on pairs of observed and synthetic single component seismograms, defining windows that cover as much of a given seismogram as possible, while avoiding portions of the waveform that are dominated by noise.
 
 [FlowSieve_Fortran](https://github.com/raickhr/FlowSieve_Fortran): code for performing coarse-graining operations on a spherical surface. The approach is based on the methodology presented in the paper [Convolutions on the Sphere: Commutation with Differential Operators](https://link.springer.com/article/10.1007/s13137-019-0123-9), by Hussein Aluie, GEM - International Journal on Geomathematics, 10(1), 2019.
 
@@ -1997,7 +1997,7 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [LakeModelDriver](https://github.com/wubulks/LakeModelDriver): lightweight, modular framework for integrating multiple lake models (e.g., FLake, Simstrat) with a unified interface, enabling seamless coupling with the Common Land Model (CoLM) or standalone execution, by Omarjan
 
-[Line-By-Line Radiative Transfer Model(LBLRTM)](https://github.com/AER-RC/LBLRTM): accurate and efficient line-by-line radiative transfer model derived from the Fast Atmospheric Signature Code (FASCODE), from AER-RC. LBLRTM has been, and continues to be, extensively validated against atmospheric radiance spectra from the ultraviolet to the sub-millimeter.
+[Line-By-Line Radiative Transfer Model (LBLRTM)](https://github.com/AER-RC/LBLRTM): accurate and efficient line-by-line radiative transfer model derived from the Fast Atmospheric Signature Code (FASCODE), from AER-RC. LBLRTM has been, and continues to be, extensively validated against atmospheric radiance spectra from the ultraviolet to the sub-millimeter.
 
 [Linking_SAR_and_ABL_structure](https://github.com/HugoJacq/Linking_SAR_and_ABL_structure): namelists and postprocessing scripts by Hugo Jacquet for the [Meso-NH model](https://gmd.copernicus.org/articles/11/1929/2018/), an atmospheric non hydrostatic research model that is applied to a broad range of resolutions, from synoptic to turbulent scales, and is designed for studies of physics and chemistry.
 
@@ -2021,7 +2021,7 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [MAIZSIM](https://github.com/USDA-ARS-ACSL/MAIZSIM): mechanistic model of maize growth, development and yield, written in C++ (crop) and Fortran (soil), from the U.S. Department of Agriculture Adaptive Cropping Systems Laboratory. The model is interfaced with [2DSOIL](https://data.nal.usda.gov/dataset/2dsoil-version-03), a two dimensional simulator of soil water and heat movement, and solute transport. Also [SPUDSIM](https://github.com/USDA-ARS-ACSL/SPUDSIM) for potatoes, [2DGLYCIM](https://github.com/USDA-ARS-ACSL/2DGLYCIM) for soybeans, [WheatSim](https://github.com/USDA-ARS-ACSL/WheatSim) for wheat, [RICESIM-ORYZA](https://github.com/USDA-ARS-ACSL/RICESIM-ORYZA) for rice, [GOSSYM-2DSOIL](https://github.com/USDA-ARS-ACSL/GOSSYM-2DSOIL) for cotton, and [2DLEAF](https://github.com/USDA-ARS-ACSL/2DLEAF) to simulate gas transport and photosynthesis inside a leaf.
 
-[makesoil](https://github.com/ARVE-Research/makesoil): usse [SoilGrids](https://soilgrids.org/) data and pedotransfer functions to create soil properties maps, from ARVE Research. An associated paper is [Modeling soil hydraulic properties for a wide range of soil conditions](https://www.sciencedirect.com/science/article/abs/pii/S0304380008003505), by Vincent Balland et al., <i>Ecological Modelling</i> (2008).
+[makesoil](https://github.com/ARVE-Research/makesoil): uses [SoilGrids](https://soilgrids.org/) data and pedotransfer functions to create soil properties maps, from ARVE Research. An associated paper is [Modeling soil hydraulic properties for a wide range of soil conditions](https://www.sciencedirect.com/science/article/abs/pii/S0304380008003505), by Vincent Balland et al., <i>Ecological Modelling</i> (2008).
 
 [MANDIFORE_modeling](https://github.com/MortonArb-ForestEcology/MANDIFORE_modeling): Forestry x climate scenarios for NSF-funded MANDIFORE project, by Christy Rollinson and Lucien Fitzpatrick
 
@@ -2094,7 +2094,7 @@ and Cameron Bracken
 
 [Oceanic Regional Circulation and Tide Model (ORCTM)](https://github.com/HuangOCEAN02/ORCTM): code that by including nonhydrostatic dynamics can numerically reproduce Internal Solitary Waves (ISWs) dynamics, by HaoHuang
 
-[Ocean Successive Orders with Atmosphere - Advanced (RadiativeTransferCode-OSOAA)](https://github.com/CNES/RadiativeTransferCode-OSOAA): accurate computation of the radiative tranfer into the Ocean-Atmosphere system including polarisation, coupling terms, and the agitated surface, from CNES. Also [Successive Orders of Scattering method coupled with the gaseous ABSorptions (SOS-ABS)](https://github.com/CNES/RadiativeTransferCode-SOS).
+[Ocean Successive Orders with Atmosphere - Advanced (RadiativeTransferCode-OSOAA)](https://github.com/CNES/RadiativeTransferCode-OSOAA): accurate computation of the radiative transfer into the Ocean-Atmosphere system including polarisation, coupling terms, and the agitated surface, from CNES. Also [Successive Orders of Scattering method coupled with the gaseous ABSorptions (SOS-ABS)](https://github.com/CNES/RadiativeTransferCode-SOS).
 
 [OceanWave3D-Fortran90](https://github.com/apengsigkarup/OceanWave3D-Fortran90): efficient coastal engineering research tool used worldwide for simulation of nonlinear and dispersive free surface waves in varying bathymetries from very deep to shallow water. An associated paper is [Analysis of Efficient Preconditioned Defect Correction Methods for Nonlinear Water Waves](https://onlinelibrary.wiley.com/doi/abs/10.1002/fld.3873), by Allan Peter Engsig-Karup, International Journal of Numerical Methods in Fluids (2013).
 
@@ -2177,7 +2177,7 @@ This package also provides a set of tools for visualizing/converting simulation 
 
 [PyProSAIL](https://github.com/robintw/PyProSAIL): Python interface by Robin Wilson to the ProSAIL combined leaf optical properties (PROSPECT) and canopy bi-directional reflectance (SAIL) model, in Fortran
 
-[PyRaysum](https://github.com/paudetseis/PyRaysum):g enerates sets of ray-theoretical seismograms for an incident plane wave (teleseismic approximation) for models consisting of a stack of layers with planar but nonparallel (dipping) interfaces, allowing the possibility of anisotropy in the layers. Incident P and S waves are supported.
+[PyRaysum](https://github.com/paudetseis/PyRaysum): generates sets of ray-theoretical seismograms for an incident plane wave (teleseismic approximation) for models consisting of a stack of layers with planar but nonparallel (dipping) interfaces, allowing the possibility of anisotropy in the layers. Incident P and S waves are supported.
 PyRaysum is a Python wrapper around the Fortran software Raysum, originally developed by Andrew Frederiksen.
 
 [pySIR](https://github.com/aasensio/pySIR): Python wrapper for the Stokes Inversion based on Response functions Fortran code by Ruiz Cobo & del Toro Iniesta (1992)
@@ -2412,7 +2412,7 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [BsaLib](https://github.com/miEsMar/BsaLib): library for the Bispectral Stochastic Analysis of structures under non-Gaussian stationary random actions. An associated paper is [Non-Gaussian buffeting analysis of large structures by means of a Proper Orthogonal Decomposition](https://www.sciencedirect.com/science/article/abs/pii/S0167610523002799), by M. Esposito Marzino and V. Denoël, Journal of Wind Engineering and Industrial Aerodynamics (2023).
 
-[CCFatiguePlatform](https://github.com/EPFL-ENAC/CCFatiguePlatform): web application to faciltate manipulation and harmonized storage of composite materials testing datasets, from EPFL-ENAC
+[CCFatiguePlatform](https://github.com/EPFL-ENAC/CCFatiguePlatform): web application to facilitate manipulation and harmonized storage of composite materials testing datasets, from EPFL-ENAC
 
 [CONTACT](https://github.com/eve70a/CONTACT): advanced simulation program for the study of three-dimensional frictional contact problems, such as occur between wheel and rail, in roller bearings and in offset printing devices, by Edwin Vollebregt
 
@@ -2700,7 +2700,7 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [sci-format-io](https://github.com/aminilia/sci-format-io): scientific I/O converters that read NetCDF-4 datasets and write Zarr v3 (zarr_format: 3) and WMO GRIB2 (Edition 2) files directly from scratch — paired with an automated read/write/storage efficiency benchmark and cross-language verification & validation suite (verified against zarr-python v3 and ECMWF ecCodes), by Amin Ilia
 
-[SDF_FORTRAN](https://github.com/Warwick-Plasma/SDF_FORTRAN): library for accessing files in the SDF (self-descibing file) format, by Keith Bennett et al.
+[SDF_FORTRAN](https://github.com/Warwick-Plasma/SDF_FORTRAN): library for accessing files in the SDF (self-describing file) format, by Keith Bennett et al.
 
 [Self-Baked-Fortran-NetCDF-Library](https://github.com/han190/Self-Baked-Fortran-NetCDF-Library): light-weight NetCDF C Library wrapper and an intermediate interface, by Han Tang. The major difference between this library and most of the other implementations (for example nc4fortran) is that this library is built on top of NetCDF C library directly.
 
@@ -3115,7 +3115,7 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 
 [M_stopwatch](https://github.com/urbanjost/M_stopwatch): package for measuring cpu and wall clock execution time by urbanjost, based on [StopWatch](https://math.nist.gov/StopWatch/). It supports the wall clock, CPU clock, and a breakdown of the CPU clock into user and system times.
 
-[Nathan Ouedraogo](https://github.com/noshou/NdTreeFortran): thread-safe N-dimensional tree library, by Nathan Ouedraogo. It provides two concrete tree types, a balanced kd-tree and a balanced ball-tree, both with radius nearest-neighbour search, id-based lookup, physical node removal, and DBSCAN clustering.
+[NdTreeFortran](https://github.com/noshou/NdTreeFortran): thread-safe N-dimensional tree library, by Nathan Ouedraogo. It provides two concrete tree types, a balanced kd-tree and a balanced ball-tree, both with radius nearest-neighbour search, id-based lookup, physical node removal, and DBSCAN clustering.
 
 [oolong](https://github.com/EdHone/oolong): object-oriented logging system by Ed Hone that aims to provide a simple, flexible logging interface that will enable a wide range of logging functionality for a wide range of model paradigms
 
@@ -3538,7 +3538,7 @@ For many practically useful two-variable functions ("sign-regular kernels"), Ker
 [WenOOF](https://github.com/Fortran-FOSS-Programmers/WenOOF): Weighted Essentially Non-Oscillatory (WENO) interpolation, from Fortran-FOSS-Programmers
 
 ## Linear Algebra
-[aldaas2021robust](https://github.com/prj-/aldaas2021robust): code asssociated with paper by Al Daas, Hussam and Jolivet, Pierre and Scott, Jennifer A., "A Robust Algebraic Domain Decomposition Preconditioner for Sparse Normal Equations", 2021, SIAM Journal on Scientific Computing
+[aldaas2021robust](https://github.com/prj-/aldaas2021robust): code associated with paper by Al Daas, Hussam and Jolivet, Pierre and Scott, Jennifer A., "A Robust Algebraic Domain Decomposition Preconditioner for Sparse Normal Equations", 2021, SIAM Journal on Scientific Computing
 
 [amg4psblas](https://github.com/sfilippone/amg4psblas): Algebraic Multigrid Package based on PSBLAS (Parallel Sparse BLAS version 3.7), for the iterative solution of large and sparse linear systems, by sfilippone et al.
 
@@ -3679,7 +3679,7 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [Matran](https://github.com/Beliavsky/Matran): wrapper that implements matrix operations and computes matrix decompositions using Lapack and the Blas, by G. W. Stewart. Although Matran is not based on a formally defined matrix language, it provides the flavor and convenience of coding in matrix oriented systems like Matlab or Octave.
 
-[Matrix Equations PACKage (MEPACK)](https://github.com/mpimd-csc/mepack): library for the solution of dense Sylvester-like matrix equations, by Martin Köhler. Martin Köhler
+[Matrix Equations PACKage (MEPACK)](https://github.com/mpimd-csc/mepack): library for the solution of dense Sylvester-like matrix equations, by Martin Köhler.
 
 [M_blas](https://github.com/urbanjost/M_blas): Fortran BLAS library implemented as a free-format module, by urbanjost
 
@@ -3765,7 +3765,7 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [TensorTools](https://github.com/llamm-de/tensor_tools): modern Fortran library for tensor calculus, by Lukas Lamm
 
-[transpose-free Quasi Minimal Resdiual library for GPUs (tfQMRgpu)](https://github.com/real-space/tfQMRgpu): solves linear equations for several right hand sides (RHSs) at a time using *vectorization* over CUDA threads, for block sparse matrices in BSR format, by Paul Baumeister et al. Written in CUDA C and callable from Fortran.
+[transpose-free Quasi Minimal Residual library for GPUs (tfQMRgpu)](https://github.com/real-space/tfQMRgpu): solves linear equations for several right hand sides (RHSs) at a time using *vectorization* over CUDA threads, for block sparse matrices in BSR format, by Paul Baumeister et al. Written in CUDA C and callable from Fortran.
 
 [tri_indices](https://github.com/yymmt742/tri_indices): provides a mapping/inverse mapping from an index of an upper triangular matrix to an index of a one-dimensional array, by yymmt742
 
@@ -3773,7 +3773,7 @@ low-rank nonnegative matrix completion, and low-rank matrix and tensor approxima
 
 [vanhuffel](https://github.com/ivan-pi/vanhuffel): partial total least squares routines from Sabine Van Huffel
 
-[Visual-Fortran-Solvers](https://github.com/Niceno/Visual-Fortran-Solvers): linear equation solvers, including preconditioned conjugagate gradient, by Bojan Niceno, adapted from [Numerical Analysis: Mathematics of Scientific Computing](https://web.ma.utexas.edu/CNA/NA3/), by David Kincaid & Ward Cheney, using OpenACC to access GPUs
+[Visual-Fortran-Solvers](https://github.com/Niceno/Visual-Fortran-Solvers): linear equation solvers, including preconditioned conjugate gradient, by Bojan Niceno, adapted from [Numerical Analysis: Mathematics of Scientific Computing](https://web.ma.utexas.edu/CNA/NA3/), by David Kincaid & Ward Cheney, using OpenACC to access GPUs
 
 [Zolo-SVD](https://github.com/shengguolsg/Zolo-SVD): implements QDWH-PD, QDWH-SVD, and Zolo-SVD algorithms. It uses the [ELPA](https://pure.mpg.de/rest/items/item_2029617/component/file_2030620/content) package to compute the eigendecompositions when computing SVD. A structured QR factorization algorithm is also included, which are modified from Scalapack routines and are usually faster. Associated paper: [A high performance implementation of Zolo-SVD algorithm on distributed memory systems](https://www.sciencedirect.com/science/article/abs/pii/S0167819118301807), by Shengguo Li et al., Parallel Computing (2019).
 
@@ -4130,7 +4130,7 @@ fast lightweight functions that return only the final AGM value, and type-bound 
 
 [Burkardt-Fortran-90-codes](https://github.com/Beliavsky/Burkardt-Fortran-90-codes): codes for cluster analysis, combinatorics, computational geometry, eigenvalues, FFTs, graph algorithms, interpolation and approximation, dense and sparse linear algebra, nonlinear equations and nonlinear least squares, uniform and non-uniform random number generation, quasirandom number generation, optimization, probability distributions, numerical integration, root-finding, sorting, special functions, wavelet transforms, and other topics, by John Burkardt. Codes from his older site are [here](https://github.com/Beliavsky/Burkardt-Fortran-90-codes-SC).
 
-[chebpak](https://github.com/saridut/chebpak): routines for Chebyshev polynomials, derivatve matrices, and interpolation, by Sarit Dutta
+[chebpak](https://github.com/saridut/chebpak): routines for Chebyshev polynomials, derivative matrices, and interpolation, by Sarit Dutta
 
 [compare](https://github.com/tcanich/compare): module to aid in comparison of real or complex numbers, by Tom Canich and Magnus Hagdorn. The module specifies a tolerance when making the comparisons to determine equality or inequality.
 
@@ -4418,7 +4418,7 @@ range of problems, from parameter optimization to complex search tasks, paramete
 
 [Fortran Differential Evolution (FDE)](https://github.com/jklebes/fDE): differential evolution and other parallel samplers, by Jason Klebes, using the algorithm from the paper [Differential Evolution Markov Chain with snooker updater and fewer chains](https://link.springer.com/article/10.1007/s11222-008-9104-9), by Cajo J. F. ter Braak and Jasper A. Vrugt, Statistics and Computing (2008)
 
-[Fortran-Grid-Search](https://github.com/JonBMay/Fortran-Grid-Search): simple serial grid search algorithm, by simple serial grid search algorithm
+[Fortran-Grid-Search](https://github.com/JonBMay/Fortran-Grid-Search): simple serial grid search algorithm, by JonBMay
 
 [FilterSD](https://github.com/jacobwilliams/FilterSD): Fortran 77 subroutines for solving nonlinear programming problems and linearly constrained problems in continuous optimization
 
@@ -4779,7 +4779,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [MORFEUS](https://github.com/sourceryinstitute/MORFEUS-Source): framework for the solution of partial differential equations (PDEs) written in modern Fortran, from sourceryinstitute. It is object oriented and attempts to provide useful abstractions for the solution of PDEs that are easy to use and performant.
 
-[N-Dimensional Solver Multrigrid (NDSM)](https://github.com/sag2021/ndsm): computes the potential (current-free) magnetic field on a rectilinear mesh in a Cartesian box, given the normal component of the magnetic field on each boundary face. An associated paper is [Relative Magnetic Helicity Based on a Periodic Potential Field](https://iopscience.iop.org/article/10.3847/1538-4357/ab8810), by Kai E. Yang et al., Astophysical Journal (2020).
+[N-Dimensional Solver Multigrid (NDSM)](https://github.com/sag2021/ndsm): computes the potential (current-free) magnetic field on a rectilinear mesh in a Cartesian box, given the normal component of the magnetic field on each boundary face. An associated paper is [Relative Magnetic Helicity Based on a Periodic Potential Field](https://iopscience.iop.org/article/10.3847/1538-4357/ab8810), by Kai E. Yang et al., Astophysical Journal (2020).
 
 [Numerical Analysis Problems and Solutions](https://github.com/Papelbon/numerical-anal): codes to solve boundary value problems and the time-dependent (time-independent) heat equation over a one dimensional region, by Pavel Kureichyk
 
@@ -5212,7 +5212,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [simmsus](https://github.com/lcec-unb/simmsus): code that simulates the motion of a system of interacting particles, initially developed for studying the physics of magnetic spherical particles in suspensions in order to better understand the properties of magnetic fluids (ferrofluids), by Rafael Gabler Gontijo and Ciro Alegretti
 
-[SIMulated PHONon topologY (simphony)](https://github.com/fballestermacia/simphony): adapts the Wannier orbital formalism to the calculation of topological propperties of phonon systems, with emphasis on polar materials, i.e., in the case of Longitudinal Optical-Transverse Optical (LO-TO) splitting, by Francesc Ballester
+[SIMulated PHONon topologY (simphony)](https://github.com/fballestermacia/simphony): adapts the Wannier orbital formalism to the calculation of topological properties of phonon systems, with emphasis on polar materials, i.e., in the case of Longitudinal Optical-Transverse Optical (LO-TO) splitting, by Francesc Ballester
 
 [Single-particle IMage Processing Linux Engine (SIMPLE)](https://github.com/hael/SIMPLE): package for analysis of cryogenic transmission electron microscopy (cryo-EM) movies of single-particles (Single-Particle Analysis, SPA), by Hans Elmlund et al.
 
@@ -5482,7 +5482,7 @@ schuurman-group. Also [General Reference Configuration Interaction package (GRAC
 
 [peslib](https://github.com/SingletC/peslib): Python interface for some of the potential energy surfaces from [POTLIB](https://www.sciencedirect.com/science/article/abs/pii/S0010465523002825)
 
-[Phonnier](https://github.com/fballestermacia/phonnier): adapts the Wannier Orbital formalism to the calculation of topological propperties of Phonon systems, with emphasis on polar materials, i.e., in the case of LO-TO splitting, by Francesc Ballester
+[Phonnier](https://github.com/fballestermacia/phonnier): adapts the Wannier Orbital formalism to the calculation of topological properties of Phonon systems, with emphasis on polar materials, i.e., in the case of LO-TO splitting, by Francesc Ballester
 
 [Plane Wave Density Functional Theory (PWDFT)](https://github.com/ebylaska/PWDFT): PW-DFT development for [NWChemEx](https://www.exascaleproject.org/research-project/nwchemex/), by Eric Bylaska et al.
 
