@@ -6181,6 +6181,8 @@ series (or its logs) is described by a linear combination of regressors, and the
 
 [pFUnit](https://github.com/Goddard-Fortran-Ecosystem/pFUnit): unit testing framework enabling JUnit-like testing of serial and MPI-parallel software written in Fortran, from Goddard-Fortran-Ecosystem. Limited support for OpenMP is also provided in the form of managing exceptions in a thread-safe manner.
 
+[ricemath-fortranio](https://github.com/ricemath/ricemath-fortranio): library for tolerance-based comparison of numerical outputs, recording and replaying procedure calls, and accessing `format`, `namelist` and unformatted binary files from other languages, by Kevin J. Rice
+
 [tap](https://github.com/gzahl/tap): minimal producer implementation of the "Test Anything Protocol" (TAP) in Fortran 90, from gzahl
 
 [test-drive](https://github.com/fortran-lang/test-drive): lightweight, procedural unit testing framework based on nothing but standard Fortran, by Sebastian Ehlert and Jeremie Vandenplas. Integration with meson, cmake and Fortran package manager (fpm) is available.
