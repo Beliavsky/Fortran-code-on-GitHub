@@ -1578,6 +1578,8 @@ engine, by montagdude and Geoff Sokoll
 
 [Frypto](https://github.com/ffadrique/Frypto): cryptographic library by Fran Martinez Fadrique
 
+[itb-fortran](https://github.com/everanium/itb-fortran): bindings to the experimental ITB symmetric encryption library, supporting message and streaming encryption and decryption, by Andrey Kuvshinov. ITB has not undergone independent cryptanalysis.
+
 [Lucifer](https://github.com/interkosmos/lucifer): Arthur Sorkin's variant of the Lucifer block cipher, a direct predecessor of DES, ported from FORTRAN IV to FORTRAN 77
 
 [MessageDigest-Fortran](https://github.com/LaplaceSoda/MessageDigest-Fortran): module for computing message digests like MD5, SHA256 and so on using the [OpenSSL](https://github.com/openssl/openssl) library, by LaplaceSoda
