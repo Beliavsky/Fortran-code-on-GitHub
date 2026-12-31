@@ -2975,6 +2975,9 @@ present simple ways to locate and correct those errors without the use of any de
 
 [fArgParse](https://github.com/Goddard-Fortran-Ecosystem/fArgParse): command line argument parsing for Fortran, from Goddard-Fortran-Ecosystem
 
+[Fast Task (FTSK)](https://github.com/sebastian-mutz/ftsk): lightweight task manager and library supporting priorities, due dates, recurring tasks, tags, progress tracking, and JSON storage, by Sebastian G. Mutz. [ftsk-gui
+](https://github.com/sebastian-mutz/ftsk-gui) is a GUI for it and [ftsk-tui](https://github.com/sebastian-mutz/ftsk-tui) is a TUI for it.
+
 [fclap](https://github.com/chselz/fclap): modular command-line argument parser inspired by Python's argparse usage style and partly by Rust's clap regarding features, by Christian Selzer and Lukas Wittmann. It provides typed values, generated help, structured non-terminating errors, groups, validators, parent parsers, and nested subcommands.
 
 [files_f90](https://github.com/jordan4ibanez/files_f90): directory reader by jordan4ibanez
