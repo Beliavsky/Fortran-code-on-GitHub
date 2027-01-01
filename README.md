@@ -2576,6 +2576,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [FiNeR](https://github.com/szaghi/FiNeR): IO of INI (config) files for modern (2003+) Fortran projects, by szaghi and kostyfisik
 
+[fJSchema](https://github.com/nncarlson/fjschema): modern Fortran library for JSON Schema validation, by Neil Carlson. It implements a subset of JSON Schema Draft 2020-12, compiles a schema once, and checks documents from files or strings, using [fYAJL](https://github.com/nncarlson/fyajl) to parse JSON. Diagnostics identify the offending value and the schema rule it violated.
+
 [flexout](https://github.com/BoldingBruggeman/flexout): Fortran-based flexible output manager with support for NetCDF and text formats, by Jorn Bruggeman et al.
 
 [flibcsv](https://github.com/freevryheid/flibcsv): bindings by Andre Smit to [libcsv](https://github.com/rgamble/libcsv), a fast and flexible CSV library written in pure ANSI C that can read and write CSV data
