@@ -5,7 +5,7 @@
 * [Differential-Algebraic Equations](#differential-algebraic-equations) (3)
 * [Delay, Boundary Value, and Continuation Problems](#delay-boundary-value-and-continuation-problems) (3)
 * [Object-Oriented ODE Frameworks](#object-oriented-ode-frameworks) (5)
-* [Other](#other) (5)
+* [Other](#other) (6)
 
 ### Runge-Kutta Methods
 
@@ -84,6 +84,8 @@ and Bogacki-Shampine Runge-Kutta 3rd/2nd Order (variable step).
 [fortran-xtfc](https://github.com/neuralXray/fortran-xtfc): Extreme Theory of Functional Connections (X-TFC) algorithm to solve ordinary differential equations (ODEs) as initial value problems, applied to Robertson's problem in chemical kinetics, by neuralXray
 
 [n-dimensional-scalar](https://github.com/murdock-aubry/n-dimensional-scalar): computes a basis of the solution space of n^th order scalar equations, time-independent of the magnitude and complexity of the coefficient functions, associated with preprint [The Levin approach to the numerical calculation of phase functions](https://arxiv.org/abs/2308.03288) (2023), by Murdock Aubry and James Bremer
+
+[ode-solvers-fortran](https://github.com/Gio137/ode-solvers-fortran): one-step methods for the scalar initial-value problem in Fortran 2018, by Giovanni Baccarin. Explicit Euler, implicit Euler, Crank-Nicolson, Heun, and classical Runge-Kutta 4 share one interface and are checked against exact solutions for order and stiff stability.
 
 [Parareal-Lorenz](https://github.com/KyFaxTeam/Parareal-Lorenz): implements both sequential RK4 and parallel Parareal solvers to efficiently simulate four dynamic regimes (non-walker, regular walker, chaotic walker, oscillations), from KyFaxTeam
 
