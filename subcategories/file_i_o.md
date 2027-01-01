@@ -2,7 +2,7 @@
 
 * [NetCDF](#netcdf) (23)
 * [HDF5](#hdf5) (12)
-* [JSON](#json) (5)
+* [JSON](#json) (6)
 * [YAML, TOML, INI, Namelists, and Input Files](#yaml-toml-ini-namelists-and-input-files) (12)
 * [CSV, Delimited Text, and Tables](#csv-delimited-text-and-tables) (4)
 * [Binary Files and Serialization](#binary-files-and-serialization) (12)
@@ -88,6 +88,8 @@
 
 
 ### JSON
+
+[fJSchema](https://github.com/nncarlson/fjschema): modern Fortran library for JSON Schema validation, by Neil Carlson. It implements a subset of JSON Schema Draft 2020-12, compiles a schema once, and checks documents from files or strings, using [fYAJL](https://github.com/nncarlson/fyajl) to parse JSON. Diagnostics identify the offending value and the schema rule it violated.
 
 [fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
 
