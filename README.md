@@ -5766,6 +5766,8 @@ schuurman-group. Also [General Reference Configuration Interaction package (GRAC
 
 [s2hat](https://github.com/B3Dcmb/s2hat): C and Fortran for spherical harmonics operations, by B3Dcmb
 
+[SHTOOLS](https://github.com/SHTOOLS/SHTOOLS): library with Python interface that can be used for spherical harmonic transforms, multitaper spectral analyses, expansions of gridded data into Slepian basis functions, and standard operations on global gravitational and magnetic field data, by Mark Wieczorek
+
 [sht_py](https://github.com/hottahd/sht_py): spherical harmonic expansion routine in Python+Fortran, by Hideyuki Hotta
 
 [specfun](https://github.com/jacobwilliams/specfun): modernization by Jacob Williams of [specfun.f](https://github.com/scipy/scipy/blob/main/scipy/special/specfun/specfun.f) from SciPy from the book [Computation of Special Functions](https://www.amazon.com/Computation-Special-Functions-Shanjie-Zhang/dp/0471119636), by Shanjie Zhang and Jianming Jin, Wiley (1996).
