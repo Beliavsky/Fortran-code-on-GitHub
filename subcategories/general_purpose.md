@@ -4,7 +4,7 @@
 * [Command-Line and Input File Parsing](#command-line-and-input-file-parsing) (14)
 * [Timing](#timing) (10)
 * [Operating System, Files, and Processes](#operating-system-files-and-processes) (12)
-* [Terminal Applications and Interactive Tools](#terminal-applications-and-interactive-tools) (14)
+* [Terminal Applications and Interactive Tools](#terminal-applications-and-interactive-tools) (15)
 * [Logging and Exception Handling](#logging-and-exception-handling) (3)
 * [Data Structures, Algorithms, and Design Patterns](#data-structures-algorithms-and-design-patterns) (9)
 * [Encoding, Hashing, and Compression](#encoding-hashing-and-compression) (4)
@@ -177,6 +177,8 @@ It allows the typical components of a pathname on a POSIX system (Such as GNU/Li
 [FACE](https://github.com/szaghi/FACE): Ansi Colors and Styles Environment, by szaghi et al.
 
 [facsimile](https://github.com/FortranGoingOnForty/facsimile): terminal text editor with VSCode-style key bindings, by Matthew Forrester Wolffe
+
+[Fast Task (FTSK)](https://github.com/sebastian-mutz/ftsk): lightweight task manager and library supporting priorities, due dates, recurring tasks, tags, progress tracking, and JSON storage, by Sebastian G. Mutz. [ftsk-gui](https://github.com/sebastian-mutz/ftsk-gui) is a GUI for it and [ftsk-tui](https://github.com/sebastian-mutz/ftsk-tui) is a TUI for it.
 
 [forbear](https://github.com/szaghi/forbear): progress bar environment by szaghi and jhykes
 
