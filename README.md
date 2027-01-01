@@ -1890,6 +1890,8 @@ An associated paper is [Glacial inception through rapid ice area increase driven
 
 [GFDS2026](https://github.com/mxd45za/GFDS2026): CUDA Fortran branch of the [Fire Dynamics Simulator (FDS)](https://github.com/firemodels/fds) for NVIDIA GPUs, by Xiao Xinming. It calculates three-dimensional low-Mach-number flow, multi-species transport, combustion, thermal radiation, and wall heat transfer.
 
+[geodesic-fortran](https://github.com/jacobwilliams/geodesic-fortran): library to solve geodesic problems on a planetary body (e.g., the Earth), by Jacob Williams
+
 [geographiclib-fortran](https://github.com/geographiclib/geographiclib-fortran): library to solve geodesic problems on an ellipsoid model of the earth, documented in [Algorithms for geodesics](https://link.springer.com/article/10.1007/s00190-012-0578-z), by C. F. F. Karney, J. Geodesy 87(1), 43–55 (2013)
 
 [gflow1](https://github.com/USEPA/gflow1): analytic element groundwater solver by Henk M. Haitjema. It solves steady state groundwater flow in a single aquifer, with support for conjunctive groundwater/surface water solutions, and interface seawater intrusion solutions. 
