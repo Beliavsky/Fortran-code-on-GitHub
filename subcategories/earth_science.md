@@ -10,7 +10,7 @@
 * [Geomorphology, Landslides, and Mass Flows](#geomorphology-landslides-and-mass-flows) (13)
 * [Tsunamis](#tsunamis) (6)
 * [Ocean Circulation and Physical Oceanography](#ocean-circulation-and-physical-oceanography) (28)
-* [Ocean Waves and Coastal Processes](#ocean-waves-and-coastal-processes) (12)
+* [Ocean Waves and Coastal Processes](#ocean-waves-and-coastal-processes) (13)
 * [Marine and Aquatic Biogeochemistry](#marine-and-aquatic-biogeochemistry) (9)
 * [Hydrology: Catchments, Rivers, and Floods](#hydrology-catchments-rivers-and-floods) (23)
 * [Groundwater and Subsurface Flow](#groundwater-and-subsurface-flow) (18)
@@ -393,6 +393,8 @@ Andrea Amicarelli et al. Applications: subcatchment flash floods and fast landsl
 [ShoreTrans-fortran](https://github.com/user689/ShoreTrans-fortran): simulates long-term (10-100 years) coastal change in response to sea level rise and sediment supply, accounting for sediment budgeting, shoreface translation, and multiple real-world coastal constraints, by Mohammad Traboulsi. An associated paper is [A rules-based shoreface translation and sediment budgeting tool for estimating coastal change: ShoreTrans](https://www.sciencedirect.com/science/article/pii/S0025322721000487), by R. Jak McCarroll et al., <i>Marine Geology</i> (2021).
 
 [Super-Fast INundation of CoastS (SFINCS)](https://github.com/Deltares/SFINCS): reduced-complexity model designed for super-fast modelling of compound flooding events in a dynamic way, from Deltares
+
+[University of Miami Wave Model (UMWM)](https://github.com/umwm/umwm): parallel spectral ocean wave model for CPUs and GPUs that solves the wave energy balance equation on a curvilinear grid. An associated paper is Donelan et al. (2012), [doi:10.1029/2011JC007787](https://doi.org/10.1029/2011JC007787).
 
 [WAM](https://github.com/mywave/WAM): third generation spectral ocean wave model WAM Cycle 6, written in Fortran 95 and MPI, by Arno Behrens and oguh1
 
