@@ -2566,6 +2566,8 @@ accepted for publication by The Review of Economic Studies, by Cristina Arellano
 
 [cprnc](https://github.com/ESMCI/cprnc): tool for analyzing a netCDF file or comparing two netCDF files, from Earth System Model Computational Infrastructure
 
+[csv_read_row](https://github.com/ivan-pi/csv_read_row): read numeric CSV data into arrays, one row at a time, calling the C++ [fast_float](https://github.com/fastfloat/fast_float) library, by Ivan Pribec
+
 [dataset1d](https://github.com/perrette/dataset1d): in-memory netCDF Dataset for fortran, for 1-D arrays only (so making it more similar to a pandas DataFrame), by perrette
 
 [easy-netcdf](https://github.com/onepieceze/easy-netcdf): OOP Interface to the [netcdf Fortran library](https://github.com/Unidata/netcdf-fortran), by onepieceze
